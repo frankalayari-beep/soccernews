@@ -1,5 +1,151 @@
 [
   {
+    "title": "مسابقه روز",
+    "summary": "نکات مهم از چهار بازی لیگ برتر، از جمله سفر چلسی به منچسترسیتی. لیورپول در آنفیلد از لیدز استقبال می کند، فولام میزبان برنتفورد است و نیوکاسل سفر طولانی به ایپسویچ را انجام می دهد.",
+    "content": [
+      "نکات مهم از چهار بازی لیگ برتر، از جمله سفر چلسی به منچسترسیتی. لیورپول در آنفیلد از لیدز استقبال می کند، فولام میزبان برنتفورد است و نیوکاسل سفر طولانی به ایپسویچ را انجام می دهد."
+    ],
+    "title_en": "Match of the Day",
+    "summary_en": "Highlights from four Premier League matches, including Chelsea’s trip to Manchester City. Liverpool welcome Leeds to Anfield, Fulham host Brentford, and Newcastle make the long trip to Ipswich.",
+    "content_en": [
+      "Highlights from four Premier League matches, including Chelsea’s trip to Manchester City. Liverpool welcome Leeds to Anfield, Fulham host Brentford, and Newcastle make the long trip to Ipswich."
+    ],
+    "category": "world",
+    "link": "https://www.bbc.co.uk/iplayer/episode/m0035m4p?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/images/ic/1200x675/p0psr143.jpg",
+    "timestamp": "2026-12-12T22:51:10.933343Z",
+    "news_id": 6936
+  },
+  {
+    "title": "منچسترسیتی پس از گل به خودی دیرهنگام در تریلر شش گله مقابل چلسی مساوی کرد",
+    "summary": "گل به خودی لوی کول ویل در شش دقیقه مانده به پایان به منچسترسیتی کمک کرد تا در یک بازی پر حادثه و جنجالی در ورزشگاه اتحاد، تساوی 3-3 مقابل چلسی در لیگ برتر را کسب کند.",
+    "content": [
+      "گل به خودی لوی کول ویل در شش دقیقه مانده به پایان به منچسترسیتی کمک کرد تا در یک بازی پر حادثه و جنجالی در ورزشگاه اتحاد، تساوی 3-3 مقابل چلسی در لیگ برتر را کسب کند.",
+      "گزارش بازی: لیگ برتر - منچسترسیتی 3-3 چلسی"
+    ],
+    "title_en": "Man City draw with Chelsea in six-goal thriller after late own goal",
+    "summary_en": "An own goal from Levi Colwill six minutes from time helps Manchester City secure a 3-3 draw against Chelsea in the Premier League, in an eventful and contentious match at Etihad Stadium.",
+    "content_en": [
+      "An own goal from Levi Colwill six minutes from time helps Manchester City secure a 3-3 draw against Chelsea in the Premier League, in an eventful and contentious match at Etihad Stadium.",
+      "MATCH REPORT:Premier League - Manchester City 3-3 Chelsea"
+    ],
+    "category": "world",
+    "link": "https://www.bbc.co.uk/sport/football/videos/ck1ewq93n71zo?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/244e/live/84302920-f663-11f1-a11e-7d1d67700488.jpg",
+    "timestamp": "2026-12-12T22:51:12.028382Z",
+    "news_id": 6935
+  },
+  {
+    "title": "برنتفورد با پیروزی راحت در فولام به جمع چهار تیم برتر صعود کرد",
+    "summary": "جیدون آنتونی و کین لوئیس پاتر زودتر گلزنی می‌کنند تا برنتفورد را به یک برد راحت 2-0 در برابر رقبای محلی فولام هدایت کنند - پیروزی که تیم میهمان را به جمع چهار تیم برتر لیگ برتر می‌برد.",
+    "content": [
+      "جیدون آنتونی و کین لوئیس پاتر زودتر گلزنی می‌کنند تا برنتفورد را به یک برد راحت 2-0 در برابر رقبای محلی فولام هدایت کنند - پیروزی که تیم میهمان را به جمع چهار تیم برتر لیگ برتر می‌برد."
+    ],
+    "title_en": "Brentford move into top four with comfortable win at Fulham",
+    "summary_en": "Jaidon Anthony and Keane Lewis-Potter score early to guide Brentford to a comfortable 2-0 win at local rivals Fulham - a victory which moves the away side into the top four of the Premier League.",
+    "content_en": [
+      "Jaidon Anthony and Keane Lewis-Potter score early to guide Brentford to a comfortable 2-0 win at local rivals Fulham - a victory which moves the away side into the top four of the Premier League."
+    ],
+    "category": "world",
+    "link": "https://www.bbc.co.uk/sport/football/videos/c3n0lwzrze90o?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/fa26/live/1522ce30-f65d-11f1-a11e-7d1d67700488.jpg",
+    "timestamp": "2026-12-12T22:51:13.025807Z",
+    "news_id": 6934
+  },
+  {
+    "title": "درام، هرج و مرج و عدم اطمینان - بازی برای خلاصه کردن فصل من سیتی",
+    "summary": "برترین ها: من سیتی در تریلر شش گلی، تساوی دیرهنگام مقابل چلسی را به ثمر رساند",
+    "content": [
+      "برترین ها: من سیتی در تریلر شش گلی، تساوی دیرهنگام مقابل چلسی را به ثمر رساند",
+      "تساوی دراماتیک 3-3 منچسترسیتی مقابل چلسی، فصل پر هرج و مرج تیم انزو مارسکا را با 101 دقیقه بازی خلاصه کرد که نشان دهنده عدم کنترل آنها در داخل و خارج از زمین بود.",
+      "یک بازی هیجان‌انگیز که با افت و خیز همراه بود، شامل پنج گل در نیمه دوم، دو بررسی طولانی توسط کمک داور ویدیویی (VAR) و یک گل به خودی ناگوار بود که باعث شد دو طرف یک امتیاز به اشتراک بگذارند.",
+      "روایت قبل از بازی درباره مارسکا، سرمربی سیتی و انزو فرناندز، هافبک این تیم بود که به مصاف تیم سابقشان می‌رفتند، اما ثابت شد که در یک رویارویی پر جنب و جوش فقط یک داستان فرعی بود.",
+      "نتیجه به این معنی است که سیتی اکنون تنها یک برد از هشت بازی قبلی خود در لیگ کسب کرده است - پس از پیروزی در دو بازی اول لیگ بلافاصله پس از حکم مجرمیت به دلیل نقض قوانین مالی لیگ برتر.",
+      "با اعتراض سیتی به حکم - و هنوز منتظر شنیدن مجازات آنها - چیزی که به نظر می رسید یک ذهنیت محاصره اولیه در بین بازیکنان است، به طور فزاینده ای با فضای عدم اطمینان در کل باشگاه جایگزین می شود.",
+      "مارسکا، سرمربی سیتی، گفت: «به بازیکنان گفتم که مطمئناً باز خواهد گشت. سخت است - امشب، برنتفورد، آرسنال، اگر به عقب برگردیم، شانس بیشتری برای ما خواهند داشت، اما چیزهایی وجود دارد که می‌توانیم هم در حمله و هم در دفاع بهتر انجام دهیم.",
+      "اما آنها انرژی کامل دارند. در همان لحظه مهم است که آرامش خود را حفظ کنیم.\""
+    ],
+    "title_en": "Drama, chaos and uncertainty - a game to sum up Man City's season",
+    "summary_en": "Highlights: Man City snatch late draw with Chelsea in six-goal thriller",
+    "content_en": [
+      "Highlights: Man City snatch late draw with Chelsea in six-goal thriller",
+      "Manchester City's dramatic 3-3 draw against Chelsea summed up Enzo Maresca's side's chaotic season with 101 minutes of action that encapsulated the lack of control they possess both on and off the pitch.",
+      "A thrilling game that ebbed and flowed featured five goals in the second half, two lengthy checks by the video assistant referee (VAR) and an unfortunate own goal that left the two sidessharing a point apiece.",
+      "The narrative before the game was around City boss Maresca and midfielder Enzo Fernandez coming up against their former club, but it proved only to be a subplot in an action-packed encounter.",
+      "The result means City have now won only one of their past eight league games - following victory in their first two league matches immediately after theguilty verdict for breaching the Premier League's financial rules.",
+      "With City appealing the verdict - and still waiting to hear their punishment - what seemed like an initial siege mentality among the players is increasingly being replaced by an atmosphere of uncertainty throughout the club.",
+      "\"I told the players it will turn for sure,\" said City manager Maresca. \"It is difficult - tonight, Brentford, Arsenal, if we go back will be more lucky for us, but there are things we can do better both offensively and defensively.",
+      "\"But they have full energy. At the same moment it is important we keep calm.\""
+    ],
+    "category": "world",
+    "link": "https://www.bbc.co.uk/sport/articles/cm782gl93d3yo?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/8477/live/de1ba2d0-f66c-11f1-87da-8f7c42777607.jpg",
+    "timestamp": "2026-12-12T22:51:13.924718Z",
+    "news_id": 6933
+  },
+  {
+    "title": "Verbruggen در رادار منچستریونایتد - شایعات یکشنبه",
+    "summary": "بارت وربروگن دروازه بان برایتون هدف منچستریونایتد است، یوونتوس به دنبال لیام دلپ از ناتینگهام فارست است و آرسنال درباره کنان ییلدیز مهاجم ترکیه و برنو سیلز، بازیکن جوان برزیلی پرس و جو کرده است.",
+    "content": [
+      "بارت وربروگن دروازه بان برایتون هدف منچستریونایتد است، یوونتوس به دنبال لیام دلپ از ناتینگهام فارست است و آرسنال درباره کنان ییلدیز مهاجم ترکیه و برنو سیلز، بازیکن جوان برزیلی پرس و جو کرده است.",
+      "بارت وربروگن، دروازه بان 24 ساله تیم برایتون هلند، یکی از نام های برجسته در لیست منچستریونایتد برای جایگزینی بالقوه سن لامنز، دروازه بان بلژیکی 24 ساله است. (Teamtalk)، خارجی",
+      "لیام دلپ، مهاجم ناتینگهام فارست‌هام، در لیست آرزوهای یوونتوس برای تابستان قرار دارد و این مرد انگلیسی 23 ساله به عنوان گزینه قابل اعتماد در رتبه نهم دیده می‌شود. (Gazetta dello Sport - به ایتالیایی)",
+      "آرسنال درباره کنان ییلدیز مهاجم ترکیه ای پرس و جو کرده است، اما ارزش 83 میلیون پوندی این بازیکن 21 ساله و عدم تمایل باشگاه فعلی یوونتوس برای فروش در ژانویه، پیشنهاد تابستانی را محتمل تر می کند.",
+      "مائوریسیو پوچتینو، سرمربی منچستریونایتد، خریدهایی با تجربه لیگ برتر را در پنجره نقل و انتقالات ژانویه در اولویت قرار خواهد داد.(TNT Sports)،خارجی",
+      "تاتنهام هاتسپرمیت برای جذب آدرین تروفرت، مدافع چپ فرانسوی 25 ساله بورنموث، رقیب منچستریونایتد است. (به من ورزش بده)، خارجی",
+      "منچستریونایتد به جاشوا زیرکزی، مهاجم 25 ساله هلندی گفته است که می تواند با باشگاه های دیگر صحبت کند زیرا او به دنبال بازگشت به سری آ است. (Teamtalk), خارجی",
+      "بورنموث با وجود علاقه فزاینده تعدادی از باشگاه های لیگ برتر از جمله استون ویلا، نیوکاسل یونایتد و اورتون، هیچ علاقه ای به اجازه دادن به جیمز هیل، مدافع 24 ساله انگلیس، ندارد تا در ژانویه باشگاه را ترک کند. (Teamtalk)، خارجی"
+    ],
+    "title_en": "Verbruggen on Man Utd radar - Sunday's gossip",
+    "summary_en": "Brightongoalkeeper Bart Verbruggen is a target forManchester United, Juventus are eyeingNottingham Forest's Liam Delap, andArsenalhave made enquiries about Turkey forward Kenan Yildiz and Brazilian yo...",
+    "content_en": [
+      "Brightongoalkeeper Bart Verbruggen is a target forManchester United, Juventus are eyeingNottingham Forest's Liam Delap, andArsenalhave made enquiries about Turkey forward Kenan Yildiz and Brazilian youngster Breno Sales.",
+      "Brighton'sNetherlands goalkeeper Bart Verbruggen, 24, is one of the standout names onManchester United'slist of potential replacements for Belgium stopper Senne Lammens, 24.(Teamtalk),external",
+      "Nottingham Forestforward Liam Delap is high onJuventus'wishlist for the summer with the 23-year-old Englishman seen as a reliable option at number nine.(Gazzetta dello Sport - in Italian),external",
+      "Arsenalhave made enquiries about Turkey forward Kenan Yildiz but the 21-year-old's Â£83m valuation and current clubJuventus'reluctance to sell in January make a summer bid more likely.(Turkish-Football via Goal),external",
+      "Manchester Unitedmanager Mauricio Pochettino will prioritise signings with Premier League experience in the January transfer window.(TNT Sports),external",
+      "Tottenham Hotspurmight choose to rivalManchester Unitedfor the signing ofBournemouth's French left-back Adrien Truffert, 25.(Give Me Sport),external",
+      "Manchester Unitedhave told 25-year-old Netherlands forward Joshua Zirkzee he can talk to other clubs as he seeks a return to Serie A.(Teamtalk),external",
+      "Bournemouthhave no interest in allowing England defender James Hill, 24, to leave the club in January despite mounting interest from a number of Premier League clubs, includingAston Villa,Newcastle UnitedandEverton.(Teamtalk),external"
+    ],
+    "category": "world",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cqkgm3z54dg1o?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/f6d1/live/4bb05cc0-f64d-11f1-a11e-7d1d67700488.png",
+    "timestamp": "2026-12-12T22:51:15.893642Z",
+    "news_id": 6932
+  },
+  {
+    "title": "بدون Lankshear، هیچ مشکلی برای Boro - آماده های EFL سم پارکین",
+    "summary": "سام پارکین، کارشناس امتیاز نهایی و مهاجم سابق سویندون تاون، لوتون تاون و نورثهمپتون تاون، در نزدیکی یک دوره جشن پرتلاطم، پیشنهادهای خود را از چمپیونشیپ، لیگ یک و لیگ دو انتخاب می کند.",
+    "content": [
+      "سام پارکین، کارشناس امتیاز نهایی و مهاجم سابق سویندون تاون، لوتون تاون و نورثهمپتون تاون، در نزدیکی یک دوره جشن پرتلاطم، پیشنهادهای خود را از چمپیونشیپ، لیگ یک و لیگ دو انتخاب می کند.",
+      "این سوال که چگونه میدلزبورو بدون ویل لنکشر، مهاجم 18 گله مصدوم، در طول دوره جشن کنار می‌آید، با قاطعیت در برابر پرستون پاسخ داده شد - نتیجه‌ای که کیم هلبرگ، سرمربی تیم را خوشحال خواهد کرد.",
+      "پارکین: \"قلب کیم هلبرگ برای از دست دادن ویل لنکشیر غرق خواهد شد، بنابراین سه گلزن مختلف در دیپ دیل با گل‌های لئو کاسلدین، آماریو کوزیر-دوبری و مدافع اشلی فیلیپس به وجد می‌آیند.",
+      "پرستون اخیراً به یک بازی سخت‌تر تبدیل شده است و گراهام الکساندر کمی از سمت خود تغییر کرده است. می دانم که آنها در طول هفته شکست خوردند و با یک گل مقابل پورتسموث شکست خوردند، اما رقابتی فزاینده داشتند.",
+      "\"این واقعا مهم است که آنها بیش از حد به یک مهاجم متکی نباشند، بنابراین گل زدن امروز کسلداین برای او و تیم عالی بود. کوزیر-دوبری شروع خوبی در فصل داشت اما تاثیر او بالا بود و این گل اول در 9 گل بود.\"",
+      "\"این نه تنها آن برد امروز نیست، بلکه در میانه هفته در وستهام، میدلزبورو را در بهترین حالت خود به نمایش گذاشت. این یکی از عملکردهای برجسته این فصل بود. بله، امتیاز مقابل دربی ناامیدکننده بود، اما هفت امتیاز از سه بازی، بازگشتی عالی از هفته است.",
+      "جیمی واردی در این فصل تنها یک گل برای کلارتز به ثمر رسانده است",
+      "هیچ تیمی در این فصل بیشتر از برنلی در چمپیونشیپ گل دریافت نکرده است و اگرچه نشانه‌هایی از پیشرفت دیده می‌شود، اما پس از شکست در شفیلد یونایتد، در مکان‌های سقوط در رده بیست و سوم در مشکل هستند."
+    ],
+    "title_en": "No Lankshear, no problem for Boro - Sam Parkin's EFL takeaways",
+    "summary_en": "With a hectic festive period just around the corner, Final Score pundit and former Swindon Town, Luton Town and Northampton Town striker Sam Parkin selects his takeaways from the Championship, League ...",
+    "content_en": [
+      "With a hectic festive period just around the corner, Final Score pundit and former Swindon Town, Luton Town and Northampton Town striker Sam Parkin selects his takeaways from the Championship, League One and League Two.",
+      "The question as to how Middlesbrough would cope over the festive period without injured 18-goal striker Will Lankshear was answered emphatically against Preston - a result that will have delighted manager Kim Hellberg.",
+      "Parkin:\"Kim Hellberg's heart will have sunk to lose Will Lankshear so he will have been thrilled by three different scorers at Deepdale with goals from Leo Castledine, Amario Cozier-Duberry and defender Ashley Phillips.",
+      "\"Preston has become a harder fixture lately, with Graham Alexander getting a bit of an upturn from his side. I know they lost during the week, going down by a goal against Portsmouth, but they have been increasingly competitive.",
+      "\"It is really important that they are not overly reliant on one striker so Castledine getting a goal today was great for him and the team. Cozier-Duberry had a decent start to the season but his impact had plateaued and that was a first goal in nine.",
+      "\"It is not only that win today but the one midweek at West Ham showcased Middlesbrough at their best. That was one of the standout performances of the season. Yes, the point against Derby was disappointing but seven points from three games is a great return from the week.\"",
+      "Jamie Vardy has scored just one goal for the Clarets this season",
+      "No team has conceded more goals in the Championship this season than Burnley and although there have been signs of improvement they remain mired in trouble in the relegation places in 23rd place after losing at Sheffield United."
+    ],
+    "category": "transfer",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cm93r5x3r766o?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/93db/live/2d4a1790-801e-11f0-ab3e-bd52082cd0ae.png",
+    "timestamp": "2026-12-12T22:51:17.140410Z",
+    "news_id": 6931
+  },
+  {
     "title": "درخشش راجرز و پالمر در برابر باشگاه سابق - رتبه بندی بازیکنان من سیتی - چلسی",
     "summary": "کول پالمر (سمت چپ) و مورگان راجرز از بازیکنان سابق منچسترسیتی هستند",
     "content": [
@@ -1909,139 +2055,5 @@
     "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/5efe/live/b9f255d0-f5ad-11f1-a11e-7d1d67700488.png",
     "timestamp": "2026-12-12T11:55:30.099258Z",
     "news_id": 6857
-  },
-  {
-    "title": "برای قرارداد با فرناندز خیلی دیر است؟ دوراهی های هفته 15 بازی FPL",
-    "summary": "پس از اینکه آرسنال با تساوی آخر هفته تاتنهاملاست متوقف شد، رقبای عنوان قهرمانی آنها ممکن است این آخر هفته را فرصتی برای به دست آوردن زمین بدانند.",
-    "content": [
-      "پس از اینکه آرسنال با تساوی آخر هفته تاتنهاملاست متوقف شد، رقبای عنوان قهرمانی آنها ممکن است این آخر هفته را فرصتی برای به دست آوردن زمین بدانند.",
-      "سه تیم برتر همگی در خانه هستند و توپچی ها یکشنبه میزبان بورنموث هستند، در حالی که هر دو منچستر سیتی و لیورپول در روز شنبه - به ترتیب میزبان چلسی و لیدز هستند.",
-      "منچستر یونایتد سرانجام به انتظار طولانی خود برای پیروزی در لیگ برتر در آخر هفته پایان داد و کاونتری را شکست داد و برونو فرناندس 16 امتیاز فانتزی را به دست آورد - بنابراین آیا مدیران لیگ برتر فانتزی باید به او مراجعه کنند؟",
-      "پرسون سینگال، کارشناس BBC Sport FPL به برخی از بزرگترین معضلات پیش روی مدیران FPL در هفته 15 نگاه می کند.",
-      "این یکی وابسته به مورد است. اگر هر دو را نگه دارید، یکی از آنها را بارگذاری می کنم: با توجه به اینکه داده های اساسی چلسی چقدر ضعیف بوده است، نمی خواهید خود را بیش از حد در معرض آن قرار دهید.",
-      "آنها هفته گذشته با شکست 3-0 لیورپول بسیار خوب به نظر می رسیدند، اما لیورپول با 10 نفر به پایان رسید.",
-      "از بین این دو، پالمر کسی است که من می‌فروشم. او تنها 13 امتیاز در پنج هفته بازی اخیر خود به دست آورده است و با 9.5 میلیون پوند، 1.5 میلیون پوند بیشتر از راجرز با 8.0 میلیون پوند آزاد می کند - پولی برای ارتقاء در سایر نقاط تیم.",
-      "حفظ هدف ارزان‌تر کاملاً عملی است - راجرز پنج هدف و اعداد زیربنایی کمی بهتر دارد."
-    ],
-    "title_en": "Too late to sign Fernandes? FPL gameweek 15 dilemmas",
-    "summary_en": "AfterArsenalwere held to a draw byTottenhamlast weekend, their title rivals might see this weekend as an opportunity to gain ground.",
-    "content_en": [
-      "AfterArsenalwere held to a draw byTottenhamlast weekend, their title rivals might see this weekend as an opportunity to gain ground.",
-      "The top three are all at home, with the Gunners hostingBournemouthon Sunday, while bothManchester CityandLiverpoolplay on Saturday - hostingChelseaandLeedsrespectively.",
-      "Manchester Unitedfinally ended their long wait for a Premier League win at the weekend as they beatCoventrywith Bruno Fernandes returning 16 fantasy points - so should Fantasy Premier League managers turn to him?",
-      "BBC Sport FPL expert Prasun Singhal looks at some of the biggest dilemmas facing FPL managers heading into gameweek 15.",
-      "This one is case dependent. If you hold both, I would offload one of them: given how poorChelsea's underlying data has been, you do not want to overexpose yourself to it.",
-      "They looked very good beatingLiverpool3-0 last week, butLiverpoolfinished with 10 men.",
-      "Of the two, Palmer is the one I would sell. He has returned just 13 points in his last five gameweeks, and at Â£9.5m he releases Â£1.5m more than Rogers at Â£8.0m - money to upgrade elsewhere in the team.",
-      "Keeping the cheaper one is perfectly viable - Rogers has five goals and slightly better underlying numbers."
-    ],
-    "category": "transfer",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cr868ey95edeo?at_medium=RSS&at_campaign=rss",
-    "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/df1f/live/7a5ef390-f24e-11f1-ab47-41c52e61b6df.png",
-    "timestamp": "2026-12-12T11:55:30.527989Z",
-    "news_id": 6856
-  },
-  {
-    "title": "ضربه سر دیرهنگام گابریل امتیازی برای آرسنال در مقابل اسپرز نجات داد",
-    "summary": "ضربه سر گابریل ماگالهاس در دقیقه 74 با ارسال عالی دکلان رایس باعث شد آرسنال در دربی شمال لندن مقابل تاتنهام هاتسپر به تساوی برسد. توپچی ها فاصله خود را در صدر لیگ برتر به 4 امتیاز افزایش دادند.",
-    "content": [
-      "ضربه سر گابریل ماگالهاس در دقیقه 74 با ارسال عالی دکلان رایس باعث شد آرسنال در دربی شمال لندن مقابل تاتنهام هاتسپر به تساوی برسد. توپچی ها فاصله خود را در صدر لیگ برتر به 4 امتیاز افزایش دادند.",
-      "گزارش بازی: لیگ برتر - تاتنهام هاتسپر 1-1 آرسنال"
-    ],
-    "title_en": "Late Gabriel header rescues point for Arsenal against Spurs",
-    "summary_en": "Gabriel Magalhaes's 74th-minute header from a superb Declan Rice delivery earns Arsenal a draw in the north London derby at Tottenham Hotspur. The Gunners extend their lead at the top of the Premier L...",
-    "content_en": [
-      "Gabriel Magalhaes's 74th-minute header from a superb Declan Rice delivery earns Arsenal a draw in the north London derby at Tottenham Hotspur. The Gunners extend their lead at the top of the Premier League to four points.",
-      "MATCH REPORT:Premier League - Tottenham Hotspur 1-1 Arsenal"
-    ],
-    "category": "world",
-    "link": "https://www.bbc.co.uk/sport/football/videos/c32l5g5n952eo?at_medium=RSS&at_campaign=rss",
-    "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/a7a1/live/dbe451a0-f1a4-11f1-99b6-a35a62fa4264.jpg",
-    "timestamp": "2026-12-12T11:55:31.452123Z",
-    "news_id": 6855
-  },
-  {
-    "title": "آیا کسی می تواند آرسنال را در رقابت قهرمانی لیگ برتر بگیرد؟",
-    "summary": "دنی مورفی و توبی آلدرویرلد در مورد اینکه آیا عنوان قهرمانی لیگ برتر در این فصل «بازنده آرسنال» است یا خیر، بحث می کنند، در حالی که سایر تیم ها نمی توانند از لغزش خود در فرم استفاده کنند.",
-    "content": [
-      "دنی مورفی و توبی آلدرویرلد در مورد اینکه آیا عنوان قهرمانی لیگ برتر در این فصل «بازنده آرسنال» است یا خیر، بحث می کنند، در حالی که سایر تیم ها نمی توانند از لغزش خود در فرم استفاده کنند.",
-      "بیشتر بخوانید: دوران خارق العاده به پایان رسیده است - اما آرسنال در فصل برگشت سرعت خود را نشان می دهد"
-    ],
-    "title_en": "Can anyone catch Arsenal in Premier League title race?",
-    "summary_en": "Danny Murphy and Toby Alderweireld discuss whether the Premier League title is \"Arsenal's to lose\" this season, with other teams unable to take advantage of their slip in form.",
-    "content_en": [
-      "Danny Murphy and Toby Alderweireld discuss whether the Premier League title is \"Arsenal's to lose\" this season, with other teams unable to take advantage of their slip in form.",
-      "READ MORE:Extraordinary era is over - but Arsenal set pace in throwback season"
-    ],
-    "category": "world",
-    "link": "https://www.bbc.co.uk/sport/football/videos/cqx2edx53p8mo?at_medium=RSS&at_campaign=rss",
-    "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/d02c/live/76bbf2c0-f1cb-11f1-99b6-a35a62fa4264.jpg",
-    "timestamp": "2026-12-12T11:55:32.661932Z",
-    "news_id": 6854
-  },
-  {
-    "title": "آیا بالاخره ما بهترین های اسپرز دزربی را می بینیم؟",
-    "summary": "دنی مورفی، بازیکن مسابقه روز، در مورد تاثیرگذاری تاتنهام هاتسپر مقابل آرسنال صحبت می کند.",
-    "content": [
-      "دنی مورفی، بازیکن مسابقه روز، در مورد تاثیرگذاری تاتنهام هاتسپر مقابل آرسنال صحبت می کند.",
-      "گزارش بازی: لیگ برتر - تاتنهام هاتسپر 1-1 آرسنال"
-    ],
-    "title_en": "Are we finally seeing the best of De Zerbi's Spurs?",
-    "summary_en": "Match of the Day's Danny Murphy speaks on how impressive Tottenham Hotspur played against Arsenal.",
-    "content_en": [
-      "Match of the Day's Danny Murphy speaks on how impressive Tottenham Hotspur played against Arsenal.",
-      "MATCH REPORT:Premier League - Tottenham Hotspur 1-1 Arsenal"
-    ],
-    "category": "world",
-    "link": "https://www.bbc.co.uk/sport/football/videos/crvg20e9pjnzo?at_medium=RSS&at_campaign=rss",
-    "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/dcbf/live/09926770-f1cf-11f1-99b6-a35a62fa4264.jpg",
-    "timestamp": "2026-12-12T11:55:34.110981Z",
-    "news_id": 6853
-  },
-  {
-    "title": "ترکیب استقلال مقابل شمس‌آذر اعلام شد",
-    "summary": "ترکیب تیم فوتبال استقلال برای دیدار با شمس‌آذر در هفته یازدهم لیگ برتر اعلام شد.",
-    "content": [
-      "ترکیب تیم فوتبال استقلال برای دیدار با شمس‌آذر در هفته یازدهم لیگ برتر اعلام شد.",
-      "به گزارش خبرنگار مهر، تیم فوتبال استقلال در هفته یازدهم لیگ برتر امروز شنبه ۲۱ آذر در ورزشگاه شهدای شهرقدس از ساعت ۱۶:۱۵ به مصاف شمس‌آذر می‌رود.",
-      "حبیب فرعباسی، رستم آشورماتوف، سامان فلاح، عارف آقاسی، صالح حردانی، ابوالفضل زمانی، اسماعیل قلی زاده، امیرمحمد رزاقی‌نیا، محمدحسین اسلامی، یاسر آسانی و سعید سحرخیزان."
-    ],
-    "title_en": "The lineup of Esteghlal against Shams Azar was announced",
-    "summary_en": "The composition of the Esteghlal football team for the match against Shams Azar in the 11th week of the Premier League was announced.",
-    "content_en": [
-      "The composition of the Esteghlal football team for the match against Shams Azar in the 11th week of the Premier League was announced.",
-      "According to Mehr reporter, Esteghlal football team will face Shams Azar in the 11th week of the Premier League today, Saturday, 21 Azar, at the Shahradeh Stadium, at 16:15.",
-      "Habib Farabbasi, Rostam Ashurmatov, Saman Fallah, Aref Agassi, Saleh Hardani, Abolfazl Zamani, Ismail Qolizadeh, Amirmohammed Razzakinia, Mohammad Hossein Eslami, Yaser Asani and Saeed Saharkhizan."
-    ],
-    "category": "iran",
-    "link": "https://www.mehrnews.com/news/7040084/%D8%AA%D8%B1%DA%A9%DB%8C%D8%A8-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D8%B4%D9%85%D8%B3-%D8%A2%D8%B0%D8%B1-%D8%A7%D8%B9%D9%84%D8%A7%D9%85-%D8%B4%D8%AF",
-    "image": "https://media.mehrnews.com/d/2026/12/03/4/6288127.jpg?ts=1796307791431",
-    "timestamp": "2026-12-12T11:55:37.236400Z",
-    "news_id": 6852
-  },
-  {
-    "title": "برتری پرگل سرخپوشان برابر تیم امید در دیداری تدارکاتی",
-    "summary": "دیدار تیم های ملی امید و بزرگسالان پرسپولیس با پیروزی سرخ‌ها به پایان رسید.",
-    "content": [
-      "دیدار تیم های ملی امید و بزرگسالان پرسپولیس با پیروزی سرخ‌ها به پایان رسید.",
-      "به گزارش خبرگزاری مهر، تیم ملی امید ایران در آخرین روز از اردوی آذرماه خود مقابل بزرگسالان پرسپولیس به میدان رفت که این بازی با برد ۴ بر صفر پرسپولیس همراه بود.",
-      "محمد عمری دو گل و امیرحسین محمودی و ایگور سرگیف گلزنان پرسپولیس در این دیدار بودند که در سه وقت ۳۵ دقیقه‌ای برگزار شد.",
-      "یحیی گل‌محمدی سرمربی تیم ملی امید با فلسفه ارزیابی تمام استعدادهای موجود در این اردو، سعی کرد بیشتر، نفرات حاضر در لیگ یک و رده امیدها را ببیند در جریان بازی‌ دوستانه امروز از تمام نفرات حاضر در این اردوی ۵ روزه استفاده کرد تا آنها فرصت بازی مقابل تیم های اینچنینی را پیدا کنند.",
-      "شایان ذکر است مهدی تاج، پیمان حدادی و حمید استیلی تماشاگر ویژه این بازی بودند."
-    ],
-    "title_en": "The high-scoring victory of the Red Army against the Omid team in a preparatory match",
-    "summary_en": "The match between the national teams of Omid and the seniors of Persepolis ended with the victory of the Reds.",
-    "content_en": [
-      "The match between the national teams of Omid and the seniors of Persepolis ended with the victory of the Reds.",
-      "According to Mehr News Agency, Iran's Omid national team played against the seniors of Persepolis on the last day of their camp in December, and Persepolis won this game 4-0.",
-      "Mohammad Omari scored two goals, Amirhossein Mahmoudi and Igor Sergeev were the scorers of Persepolis in this match, which was held in three 35-minute periods.",
-      "Yahya Golmohammadi, the head coach of Omid national team, with the philosophy of evaluating all the talents in this camp, tried to see more of the players present in League 1 and the Omid category. During today's friendly match, he used all the players present in this 5-day camp so that they get the opportunity to play against such teams.",
-      "It is worth mentioning that Mehdi Taj, Peyman Haddadi and Hamid Stili were special spectators of this game."
-    ],
-    "category": "iran",
-    "link": "https://www.mehrnews.com/news/7040114/%D8%A8%D8%B1%D8%AA%D8%B1%DB%8C-%D9%BE%D8%B1%DA%AF%D9%84-%D8%B3%D8%B1%D8%AE%D9%BE%D9%88%D8%B4%D8%A7%D9%86-%D8%A8%D8%B1%D8%A7%D8%A8%D8%B1-%D8%AA%DB%8C%D9%85-%D8%A7%D9%85%DB%8C%D8%AF-%D8%AF%D8%B1-%D8%AF%DB%8C%D8%AF%D8%A7%D8%B1%DB%8C-%D8%AA%D8%AF%D8%A7%D8%B1%DA%A9%D8%A7%D8%AA%DB%8C",
-    "image": "https://media.mehrnews.com/d/2026/12/12/4/6298146.jpg?ts=1797072203680",
-    "timestamp": "2026-12-12T11:55:39.453421Z",
-    "news_id": 6851
   }
 ]
