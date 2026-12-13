@@ -1,5 +1,220 @@
 [
   {
+    "title": "مسابقه روز",
+    "summary": "رهبران آرسنال به مصاف بورنموث می روند و دو تیم انتهایی در یکشنبه شلوغ لیگ برتر وقتی منچستریونایتد به کریستال پالاس می روند.بیشتر",
+    "content": [
+      "رهبران آرسنال به مصاف بورنموث می روند و دو تیم انتهایی در یکشنبه شلوغ لیگ برتر وقتی منچستریونایتد به کریستال پالاس می روند.بیشتر"
+    ],
+    "title_en": "Match of the Day",
+    "summary_en": "Leaders Arsenal face Bournemouth, and the bottom two sides meet when Manchester United go to Crystal Palace on a busy Sunday in the Premier League.More",
+    "content_en": [
+      "Leaders Arsenal face Bournemouth, and the bottom two sides meet when Manchester United go to Crystal Palace on a busy Sunday in the Premier League.More"
+    ],
+    "category": "world",
+    "link": "https://www.bbc.co.uk/iplayer/episode/m0035lq3?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/images/ic/1200x675/p0psr1yz.jpg",
+    "timestamp": "2026-12-13T22:34:33.490200Z",
+    "news_id": 7104
+  },
+  {
+    "title": "بوندسلیگا",
+    "summary": "نکات مهم روز سیزدهم مسابقات بوندسلیگا را تماشا کنید.",
+    "content": [
+      "نکات مهم روز سیزدهم مسابقات بوندسلیگا را تماشا کنید."
+    ],
+    "title_en": "Bundesliga",
+    "summary_en": "Watch highlights from matchday 13 in the Bundesliga.",
+    "content_en": [
+      "Watch highlights from matchday 13 in the Bundesliga."
+    ],
+    "category": "world",
+    "link": "https://www.bbc.co.uk/iplayer/episode/l005953j?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/images/ic/1200x675/p0psjxdw.jpg",
+    "timestamp": "2026-12-13T22:34:35.386567Z",
+    "news_id": 7103
+  },
+  {
+    "title": "منچستریونایتد پس از شکست مقابل پالاس، در منطقه سقوط باقی ماند",
+    "summary": "منچستریونایتد پس از دو گل ژان فیلیپ ماتتا که پیروزی ارزشمندی را برای باشگاه انتهای جدولی کریستال پالاس به ارمغان آورد، همچنان در منطقه سقوط لیگ برتر باقی می ماند.",
+    "content": [
+      "منچستریونایتد پس از دو گل ژان فیلیپ ماتتا که پیروزی ارزشمندی را برای باشگاه انتهای جدولی کریستال پالاس به ارمغان آورد، همچنان در منطقه سقوط لیگ برتر باقی می ماند.",
+      "گزارش بازی: لیگ برتر - کریستال پالاس 2-1 منچستریونایتد"
+    ],
+    "title_en": "Man Utd stay in relegation zone after defeat by bottom side Palace",
+    "summary_en": "Manchester United remain in the Premier League relegation zone after Jean-Philippe Mateta's double secures a priceless victory for bottom club Crystal Palace.",
+    "content_en": [
+      "Manchester United remain in the Premier League relegation zone after Jean-Philippe Mateta's double secures a priceless victory for bottom club Crystal Palace.",
+      "MATCH REPORT:Premier League - Crystal Palace 2-1 Manchester United"
+    ],
+    "category": "world",
+    "link": "https://www.bbc.co.uk/sport/football/videos/cr5y199ld370o?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/98ce/live/5016d960-f738-11f1-a11e-7d1d67700488.jpg",
+    "timestamp": "2026-12-13T22:34:37.555219Z",
+    "news_id": 7102
+  },
+  {
+    "title": "آرسنال بورنموث را شکست داد و در صدر جدول قرار گرفت",
+    "summary": "مارتین اودگارد دو گل زد تا آرسنال با پیروزی قاطع مقابل بورنموث در ورزشگاه امارات، دفاع از عنوان قهرمانی خود در لیگ برتر را به مسیر خود بازگرداند.",
+    "content": [
+      "مارتین اودگارد دو گل زد تا آرسنال با پیروزی قاطع مقابل بورنموث در ورزشگاه امارات، دفاع از عنوان قهرمانی خود در لیگ برتر را به مسیر خود بازگرداند."
+    ],
+    "title_en": "Arsenal thrash Bournemouth to extend lead at top of table",
+    "summary_en": "Martin Odegaard scores twice as Arsenal get their Premier League title defence back on track with an emphatic win against Bournemouth at Emirates Stadium.",
+    "content_en": [
+      "Martin Odegaard scores twice as Arsenal get their Premier League title defence back on track with an emphatic win against Bournemouth at Emirates Stadium."
+    ],
+    "category": "world",
+    "link": "https://www.bbc.co.uk/sport/football/videos/c8e39dd2w1x4o?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/ecd9/live/e8e7ed00-f71a-11f1-a11e-7d1d67700488.jpg",
+    "timestamp": "2026-12-13T22:34:40.283358Z",
+    "news_id": 7101
+  },
+  {
+    "title": "در حالی که استون ویلا کاونتری را نابود کرد، جکسون هت تریک کرد",
+    "summary": "نیکلاس جکسون در اولین بازی لیگ برتر بین دو باشگاه در 25 سال گذشته، استون ویلا را شکست داد و کاونتری سیتی را شکست داد.",
+    "content": [
+      "نیکلاس جکسون در اولین بازی لیگ برتر بین دو باشگاه در 25 سال گذشته، استون ویلا را شکست داد و کاونتری سیتی را شکست داد."
+    ],
+    "title_en": "Jackson hits hat-trick as Aston Villa demolish Coventry",
+    "summary_en": "Nicolas Jackson scored a hat-trick as Aston Villa thrashed Coventry City in the first Premier League game between the clubs for 25 years.",
+    "content_en": [
+      "Nicolas Jackson scored a hat-trick as Aston Villa thrashed Coventry City in the first Premier League game between the clubs for 25 years."
+    ],
+    "category": "world",
+    "link": "https://www.bbc.co.uk/sport/football/videos/cq808mmg0k5no?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/9fdc/live/05d71b70-f725-11f1-8195-9b194497d3ab.jpg",
+    "timestamp": "2026-12-13T22:34:41.934813Z",
+    "news_id": 7100
+  },
+  {
+    "title": "برایتون بازی بدون برد را با پیروزی مقابل اورتون به پایان رساند",
+    "summary": "پاسکال گروس و کارالامپوس کوستولاس هدف قرار گرفتند تا برایتون با پیروزی شایسته در برابر اورتون ولرم، چهار بازی بدون برد در لیگ برتر را به پایان برساند.",
+    "content": [
+      "پاسکال گروس و کارالامپوس کوستولاس هدف قرار گرفتند تا برایتون با پیروزی شایسته در برابر اورتون ولرم، چهار بازی بدون برد در لیگ برتر را به پایان برساند."
+    ],
+    "title_en": "Brighton end winless run with victory against Everton",
+    "summary_en": "Pascal Gross and Charalampos Kostoulas were on target as Brighton end a four-match winless run in the Premier League with a deserved victory over a tepid Everton.",
+    "content_en": [
+      "Pascal Gross and Charalampos Kostoulas were on target as Brighton end a four-match winless run in the Premier League with a deserved victory over a tepid Everton."
+    ],
+    "category": "world",
+    "link": "https://www.bbc.co.uk/sport/football/videos/cmr4g11qy16go?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/c256/live/3c35ff40-f71d-11f1-a177-cdd300155b36.jpg",
+    "timestamp": "2026-12-13T22:34:44.168616Z",
+    "news_id": 7099
+  },
+  {
+    "title": "زمان دربی برگشت استقلال و پرسپولیس اعلام شد",
+    "summary": "سازمان لیگ زمان دیدار تیم های فوتبال استقلال و پرسپولیس در دربی ۱۰۸پایتخت را اعلام کرد.",
+    "content": [
+      "سازمان لیگ زمان دیدار تیم های فوتبال استقلال و پرسپولیس در دربی ۱۰۸پایتخت را اعلام کرد.",
+      "به گزارش خبرگزاری مهر، دیدار تیم‌های فوتبال استقلال و پرسپولیس در چارچوب هفته بیست‌ودوم لیگ برتر، روز چهارشنبه ۱۴ بهمن و از ساعت ۱۷ برگزار خواهد شد. سازمان لیگ اعلام کرده است ورزشگاه میزبان این مسابقه متعاقبا مشخص و اعلام می‌شود."
+    ],
+    "title_en": "The time of the return derby between Esteghlal and Persepolis has been announced",
+    "summary_en": "The league organization announced the meeting time between Esteghlal and Persepolis football teams in the 108 capital derby.",
+    "content_en": [
+      "The league organization announced the meeting time between Esteghlal and Persepolis football teams in the 108 capital derby.",
+      "According to Mehr news agency, the match between Esteghlal and Persepolis football teams will be held in the framework of the 22nd week of the Premier League, on Wednesday, 14th of Bahman, from 17:00. The league organization has announced that the host stadium of this match will be determined and announced later."
+    ],
+    "category": "iran",
+    "link": "https://www.mehrnews.com/news/7041315/%D8%B2%D9%85%D8%A7%D9%86-%D8%AF%D8%B1%D8%A8%DB%8C-%D8%A8%D8%B1%DA%AF%D8%B4%D8%AA-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D9%88-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D8%A7%D8%B9%D9%84%D8%A7%D9%85-%D8%B4%D8%AF",
+    "image": "https://media.mehrnews.com/d/2025/12/05/4/5810427.jpg?ts=1764957663019",
+    "timestamp": "2026-12-13T22:34:47.339581Z",
+    "news_id": 7098
+  },
+  {
+    "title": "استعفای مظفری‌زاده از مدیرعاملی تراکتور",
+    "summary": "مدیرعامل باشگاه تراکتور از سمت خود در این تیم تبریزی استعفا داد.",
+    "content": [
+      "مدیرعامل باشگاه تراکتور از سمت خود در این تیم تبریزی استعفا داد.",
+      "به گزارش خبرنگار مهر، سعید مظفری‌زاده با انتشار پیامی در صفحه شخصی خود در اینستاگرام از سمت مدیرعاملی باشگاه تراکتور استعفا کرد. این تصمیم در شرایطی اتخاذ شده که پس از تساوی بدون گل تراکتور مقابل فجر سپاسی، حواشی و انتقادها از وضعیت این تیم افزایش یافت اما محمدرضا زنوزی مالک باشگاه و عوامل مدیریتی و فنی تبریزی ها نسبت به سر دادن دوباره شعارهای قومیتی واکنش منفی نشان دادند و دنبال تغییر رویکرد شدند."
+    ],
+    "title_en": "Mozafarizadeh's resignation as the CEO of Tractor",
+    "summary_en": "The CEO of Tractor Club resigned from his position in this Tabrizi team.",
+    "content_en": [
+      "The CEO of Tractor Club resigned from his position in this Tabrizi team.",
+      "According to the reporter of Mehr, Saeed Mozafarizadeh resigned from the position of CEO of Tractor Club by publishing a message on his personal page on Instagram. This decision was taken in the situation that after Tractor's goalless draw against Fajar Sepasi, criticisms about the situation of this team increased, but Mohammad Reza Zenozi, the owner of the club and the management and technical staff of Tabrizi showed a negative reaction to the chanting of ethnic slogans again and sought to change their approach."
+    ],
+    "category": "iran",
+    "link": "https://www.mehrnews.com/news/7041314/%D8%A7%D8%B3%D8%AA%D8%B9%D9%81%D8%A7%DB%8C-%D9%85%D8%B8%D9%81%D8%B1%DB%8C-%D8%B2%D8%A7%D8%AF%D9%87-%D8%A7%D8%B2-%D9%85%D8%AF%DB%8C%D8%B1%D8%B9%D8%A7%D9%85%D9%84%DB%8C-%D8%AA%D8%B1%D8%A7%DA%A9%D8%AA%D9%88%D8%B1",
+    "image": "https://media.mehrnews.com/d/2026/11/22/4/6273214.jpg?ts=1795349104328",
+    "timestamp": "2026-12-13T22:34:49.399190Z",
+    "news_id": 7097
+  },
+  {
+    "title": "حسین نژاد به درهای خروج دینامو نزدیک شد",
+    "summary": "مدیرعامل باشگاه دینامو ماخاچ قلعه خبر داد احتمال جدایی محمدجواد حسین نژاد وجود دارد.",
+    "content": [
+      "مدیرعامل باشگاه دینامو ماخاچ قلعه خبر داد احتمال جدایی محمدجواد حسین نژاد وجود دارد.",
+      "به گزارش خبرنگار مهر، محمدجواد حسین‌نژاد، هافبک ایرانی دینامو ماخاچ‌قلعه، در سال‌های اخیر با نمایش‌های قابل‌توجه خود در ترکیب این تیم، مورد توجه باشگاه‌های مختلف قرار گرفته است. به همین دلیل، در آستانه پنجره‌های نقل‌وانتقالاتی همواره گمانه‌زنی‌هایی درباره احتمال جدایی او از نماینده روسیه مطرح شده است.",
+      "«شامل کامیلوویچ غازی‌زوف» مدیرعامل باشگاه دینامو ماخاچ‌ قلعه، درباره احتمال جدایی جواد از این تیم در زمستان اظهار کرد: درباره جواد همواره صحبت‌هایی مطرح است و چند باشگاه به جذب او علاقه دارند.",
+      "او افزود: احتمال می‌دهم این بازیکن در پنجره نقل‌وانتقالات زمستانی از تیم ما جدا شود، اما فعلا بهتر است وارد جزئیات نشویم.",
+      "لازم به ذکر است که باشگاه استقلال پس از حضور حسین نژاد در لیگ روسیه همیشه به جذب این بازیکن علاقه مند بوده است و باید دید در نقل و انتقالات پیش رو او راهی لیگ برتر ایران می شود یا باز فوتبال خود را در خارج از کشور دنبال می کند."
+    ],
+    "title_en": "Hossein Nejad approached the exit doors of Dinamo",
+    "summary_en": "The CEO of Dinamo Makhach Qala club announced that there is a possibility of Mohammad Javad Hosseinnejad's departure.",
+    "content_en": [
+      "The CEO of Dinamo Makhach Qala club announced that there is a possibility of Mohammad Javad Hosseinnejad's departure.",
+      "According to Mehr's reporter, Mohammad Javad Hosseinnejad, the Iranian midfielder of Dynamo Makhachkala, has been noticed by various clubs in recent years with his remarkable performances in the composition of this team. For this reason, on the eve of transfer windows, there have always been speculations about the possibility of his separation from the representative of Russia.",
+      "Shamel Kamilovich Ghazizov, the CEO of Dinamo Makhach Qala club, said about the possibility of Javad leaving this team in the winter: There are always talks about Javad and several clubs are interested in recruiting him.",
+      "He added: I think this player will leave our team in the winter transfer window, but for now it is better not to go into details.",
+      "It should be noted that Esteghlal Club has always been interested in recruiting this player after Hosseinnejad's appearance in the Russian league, and it should be seen whether he will go to the Iranian Premier League or pursue his football abroad again in the upcoming transfers."
+    ],
+    "category": "iran",
+    "link": "https://www.mehrnews.com/news/7041195/%D8%AD%D8%B3%DB%8C%D9%86-%D9%86%DA%98%D8%A7%D8%AF-%D8%A8%D9%87-%D8%AF%D8%B1%D9%87%D8%A7%DB%8C-%D8%AE%D8%B1%D9%88%D8%AC-%D8%AF%DB%8C%D9%86%D8%A7%D9%85%D9%88-%D9%86%D8%B2%D8%AF%DB%8C%DA%A9-%D8%B4%D8%AF",
+    "image": "https://media.mehrnews.com/d/2026/12/13/4/6299609.jpg?ts=1797159369228",
+    "timestamp": "2026-12-13T22:34:51.659506Z",
+    "news_id": 7096
+  },
+  {
+    "title": "دلیل غیبت بازیکن پرسپولیس مشخص شد؛ ۳ زمین تمرین در اختیار سرخ‌ها",
+    "summary": "با اعلام مدیر تیم فوتبال پرسپولیس، هافبک مونته نگرویی سرخ ها در کلاس های مربیگری در خارج از ایران شرکت کرده است.",
+    "content": [
+      "با اعلام مدیر تیم فوتبال پرسپولیس، هافبک مونته نگرویی سرخ ها در کلاس های مربیگری در خارج از ایران شرکت کرده است.",
+      "به گزارش خبرنگار مهر، محسن خلیلی، مدیر تیم فوتبال پرسپولیس، درباره آخرین وضعیت مارکو باکیچ و غیبت این بازیکن در تمرینات اظهار داشت: پس از آغاز مجدد تمرینات، مارکو به سرماخوردگی مبتلا شد و کادر پزشکی با توجه به شرایط جسمانی او، چند روزی به این بازیکن استراحت داد.",
+      "وی افزود: روز گذشته جلسه‌ای با حضور مهدی تاتار و پیمان حدادی برگزار شد که موضوع آن به کلاس‌های مربیگری در کشور سوئیس مربوط بود. مارکو اصرار داشت در این کلاس‌ها حضور پیدا کند و با توجه به شرایط جسمانی و سرماخوردگی‌ای که پشت سر گذاشته بود، این اجازه به او داده شد تا برای چند روز در کلاس‌ها شرکت کند و پس از آن به تمرینات پرسپولیس بازگردد.",
+      "مدیر تیم فوتبال پرسپولیس در ادامه درباره شرایط زمین‌های تمرینی این باشگاه و برنامه‌ریزی برای جلوگیری از مشکلات در فصل سرما تصریح کرد: در سال‌های گذشته باشگاه پرسپولیس به‌ویژه در فصل سرما با مشکلات متعدد و زیادی در زمینه زمین تمرین مواجه بود. به همین دلیل، در گفتگوهایی که با آقای حدادی داشتیم، به این جمع‌بندی رسیدیم که همواره یک زمین ذخیره و جایگزین داشته باشیم تا در صورت آسیب دیدن زمین اصلی، امکان استفاده از محل دیگری برای برگزاری تمرینات وجود داشته باشد.",
+      "خلیلی ادامه داد: در مجموعه ورزشی آزادی، یک ورزشگاه به‌طور کامل در اختیار تیم بزرگسالان قرار داشت که در یکی دو سال اخیر تمرینات در آن انجام می‌شد. با برنامه‌ریزی آقای حدادی، زمین شماره دو نیز برای تیم بانوان در نظر گرفته شد. همچنین زمین ورزشگاه شهید کاظمی شرایط مناسبی نداشت و به همین دلیل تصمیم گرفته شد با صرف هزینه، کیفیت آن بهبود پیدا کند. این زمین زیر کشت رفت و پس از دو تا سه ماه شرایط بسیار مطلوبی پیدا کرد.",
+      "وی خاطرنشان کرد: پس از بازدید آقای تاتار و با توجه به علاقه‌ای که بازیکنان به آن زمین داشتند، تصمیم گرفتیم تمرینات را در ورزشگاه شهید کاظمی برگزار کنیم. با این حال، در حال حاضر فکر می‌کنم حدود یک تا دو ماه است که زمین شماره سه ورزشگاه آزادی مورد استفاده قرار نگرفته و کاملاً آماده است تا در اختیار تیم بزرگسالان قرار بگیرد.",
+      "خلیلی با قدردانی از مدیریت باشگاه پرسپولیس بابت فراهم کردن این امکانات گفت: این موضوع جای تشکر از مدیریت باشگاه دارد؛ چرا که اکنون زمین شماره سه ورزشگاه آزادی و ورزشگاه شهید کاظمی در اختیار تیم بزرگسالان قرار دارند و زمین شماره دو نیز برای استفاده تیم بانوان در نظر گرفته شده است. مسابقات بانوان هم در ورزشگاه شهید کاظمی برگزار می‌شود.",
+      "مدیر تیم پرسپولیس در پایان تأکید کرد: فراهم شدن این امکانات کمک زیادی به ما کرده است تا بتوانیم کیفیت تمرینات را افزایش دهیم و در فصل سرما با مشکلاتی که بسیاری از تیم‌ها در زمینه شرایط نامناسب زمین با آن مواجه هستند، روبه‌رو نشویم. هدف ما این است که با در اختیار داشتن زمین‌های جایگزین، شرایط مناسبی برای برگزاری تمرینات تیم فراهم باشد."
+    ],
+    "title_en": "The reason for the absence of the Persepolis player was determined; 3 training fields at the disposal of the Reds",
+    "summary_en": "According to the manager of the Persepolis football team, the Montenegrin midfielder of the Reds has participated in coaching classes outside of Iran.",
+    "content_en": [
+      "According to the manager of the Persepolis football team, the Montenegrin midfielder of the Reds has participated in coaching classes outside of Iran.",
+      "According to Mehr reporter, Mohsen Khalili, the manager of Persepolis football team, said about the latest situation of Marco Bakic and the absence of this player in training: After the resumption of training, Marco caught a cold and the medical staff gave this player a few days rest due to his physical condition.",
+      "He added: Yesterday, a meeting was held with the presence of Mehdi Tatar and Peyman Haddadi, the subject of which was related to coaching classes in Switzerland. Marco insisted on attending these classes and considering his physical condition and the cold he suffered, he was allowed to attend the classes for a few days and then return to Persepolis training.",
+      "The manager of the Persepolis football team further explained about the conditions of the training fields of this club and planning to avoid problems in the cold season: In the past years, the Persepolis club faced many and many problems in the training field, especially in the cold season. For this reason, in the conversations we had with Mr. Haddadi, we came to the conclusion that we should always have a reserve and alternative field so that if the main field is damaged, it is possible to use another place for training.",
+      "Khalili continued: In the Azadi sports complex, a stadium was completely at the disposal of the senior team, where training was conducted in the last one or two years. With the planning of Mr. Haddadi, field number two was also considered for the women's team. Also, the field of Shahid Kazemi Stadium was not in good condition, and for this reason, it was decided to improve its quality by spending money. This land was cultivated and after two to three months it found very favorable conditions.",
+      "He noted: After Mr. Tatar's visit and considering the players' interest in that field, we decided to hold the training at Shahid Kazemi Stadium. However, at the moment I think pitch number three at the Azadi Stadium has been unused for about one to two months and is completely ready to be used by the senior team.",
+      "Khalili thanked the management of the Persepolis club for providing these facilities and said: The management of the club should be thanked for this matter. Because now, field number three of Azadi Stadium and Shahid Kazemi Stadium are at the disposal of the adult team, and field number two is also intended for use by the women's team. Women's competitions are also held at Shahid Kazemi Stadium.",
+      "In the end, Persepolis team manager emphasized: Providing these facilities has helped us a lot so that we can increase the quality of training and not face the problems that many teams face in the field in the cold season. Our goal is this"
+    ],
+    "category": "iran",
+    "link": "https://www.mehrnews.com/news/7041077/%D8%AF%D9%84%DB%8C%D9%84-%D8%BA%DB%8C%D8%A8%D8%AA-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D9%85%D8%B4%D8%AE%D8%B5-%D8%B4%D8%AF-%DB%B3-%D8%B2%D9%85%DB%8C%D9%86-%D8%AA%D9%85%D8%B1%DB%8C%D9%86-%D8%AF%D8%B1-%D8%A7%D8%AE%D8%AA%DB%8C%D8%A7%D8%B1-%D8%B3%D8%B1%D8%AE-%D9%87%D8%A7",
+    "image": "https://media.mehrnews.com/d/2026/12/04/4/6289317.jpg?ts=1796407087885",
+    "timestamp": "2026-12-13T22:34:55.252379Z",
+    "news_id": 7095
+  },
+  {
+    "title": "لیگ برتر فوتبال - فجر سپاسی و تراکتور",
+    "summary": "دیدار تیم‌های فوتبال فجر سپاسی شیراز و تراکتور سازی تبریز در چارچوب دیدار معوقه هفته یازدهم لیگ برتر فوتبال باشگاه‌های کشور، عصر شنبه ۲۱ آذرماه ۱۴۰۵ در ورزشگاه پارس شیراز برگزار شد و با تساوی بدون گل ...",
+    "content": [
+      "دیدار تیم‌های فوتبال فجر سپاسی شیراز و تراکتور سازی تبریز در چارچوب دیدار معوقه هفته یازدهم لیگ برتر فوتبال باشگاه‌های کشور، عصر شنبه ۲۱ آذرماه ۱۴۰۵ در ورزشگاه پارس شیراز برگزار شد و با تساوی بدون گل به پایان رسید."
+    ],
+    "title_en": "Premier Football League - Fajar Sepasi and Tractor",
+    "summary_en": "The match between Fajr Sepasi Shiraz and Tractor Sazi football teams of Tabriz was held in the framework of the delayed match of the 11th week of the premier football league of the country, on Saturda...",
+    "content_en": [
+      "The match between Fajr Sepasi Shiraz and Tractor Sazi football teams of Tabriz was held in the framework of the delayed match of the 11th week of the premier football league of the country, on Saturday evening, December 21, 1405, at Pars Stadium in Shiraz and ended with a goalless draw."
+    ],
+    "category": "iran",
+    "link": "https://www.mehrnews.com/photo/7040470/%D9%84%DB%8C%DA%AF-%D8%A8%D8%B1%D8%AA%D8%B1-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84-%D9%81%D8%AC%D8%B1-%D8%B3%D9%BE%D8%A7%D8%B3%DB%8C-%D9%88-%D8%AA%D8%B1%D8%A7%DA%A9%D8%AA%D9%88%D8%B1",
+    "image": "https://media.mehrnews.com/d/2026/12/12/4/6298606.jpg?ts=1797097862480",
+    "timestamp": "2026-12-13T22:34:57.092439Z",
+    "news_id": 7094
+  },
+  {
     "title": "چه کسی \"در تاریکی آمیخته شد\"؟ رتبه بندی بازیکنان کریستال پالاس - منچستریونایتد",
     "summary": "بازیکنان کریستال پالاس افتتاحیه ژان فیلیپ ماتتا را در پارک سلهرست جشن گرفتند",
     "content": [
@@ -1770,290 +1985,5 @@
     "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/fa26/live/1522ce30-f65d-11f1-a11e-7d1d67700488.jpg",
     "timestamp": "2026-12-13T13:55:05.673024Z",
     "news_id": 7025
-  },
-  {
-    "title": "مسابقه روز شنبه را دنبال کنید",
-    "summary": "نکات مهم از چهار بازی لیگ برتر، از جمله سفر چلسی به منچسترسیتی. لیورپول در آنفیلد از لیدز استقبال می کند، فولام میزبان برنتفورد است و نیوکاسل سفر طولانی به ایپسویچ را انجام می دهد.",
-    "content": [
-      "نکات مهم از چهار بازی لیگ برتر، از جمله سفر چلسی به منچسترسیتی. لیورپول در آنفیلد از لیدز استقبال می کند، فولام میزبان برنتفورد است و نیوکاسل سفر طولانی به ایپسویچ را انجام می دهد."
-    ],
-    "title_en": "Catch up on Saturday's Match of the Day",
-    "summary_en": "Highlights from four Premier League matches, including Chelsea’s trip to Manchester City. Liverpool welcome Leeds to Anfield, Fulham host Brentford, and Newcastle make the long trip to Ipswich.",
-    "content_en": [
-      "Highlights from four Premier League matches, including Chelsea’s trip to Manchester City. Liverpool welcome Leeds to Anfield, Fulham host Brentford, and Newcastle make the long trip to Ipswich."
-    ],
-    "category": "world",
-    "link": "https://www.bbc.co.uk/iplayer/episode/m0035m4p?at_medium=RSS&at_campaign=rss",
-    "image": "https://ichef.bbci.co.uk/images/ic/1200x675/p0psr143.jpg",
-    "timestamp": "2026-12-13T13:55:06.177147Z",
-    "news_id": 7024
-  },
-  {
-    "title": "Verbruggen در رادار منچستریونایتد - شایعات یکشنبه",
-    "summary": "بارت وربروگن دروازه بان برایتون هدف منچستریونایتد است، یوونتوس به دنبال لیام دلپ از ناتینگهام فارست است و آرسنال درباره کنان ییلدیز مهاجم ترکیه و برنو سیلز، بازیکن جوان برزیلی پرس و جو کرده است.",
-    "content": [
-      "بارت وربروگن دروازه بان برایتون هدف منچستریونایتد است، یوونتوس به دنبال لیام دلپ از ناتینگهام فارست است و آرسنال درباره کنان ییلدیز مهاجم ترکیه و برنو سیلز، بازیکن جوان برزیلی پرس و جو کرده است.",
-      "بارت وربروگن، دروازه بان 24 ساله تیم برایتون هلند، یکی از نام های برجسته در لیست منچستریونایتد برای جایگزینی بالقوه سن لامنز، دروازه بان بلژیکی 24 ساله است. (Teamtalk)، خارجی",
-      "لیام دلپ، مهاجم ناتینگهام فارست‌هام، در لیست آرزوهای یوونتوس برای تابستان قرار دارد و این مرد انگلیسی 23 ساله به عنوان گزینه قابل اعتماد در رتبه نهم دیده می‌شود. (Gazetta dello Sport - به ایتالیایی)",
-      "آرسنال درباره کنان ییلدیز مهاجم ترکیه ای پرس و جو کرده است، اما ارزش 83 میلیون پوندی این بازیکن 21 ساله و عدم تمایل باشگاه فعلی یوونتوس برای فروش در ژانویه، پیشنهاد تابستانی را محتمل تر می کند.",
-      "مائوریسیو پوچتینو، سرمربی منچستریونایتد، خریدهایی با تجربه لیگ برتر را در پنجره نقل و انتقالات ژانویه در اولویت قرار خواهد داد.(TNT Sports)،خارجی",
-      "تاتنهام هاتسپرمیت برای جذب آدرین تروفرت، مدافع چپ فرانسوی 25 ساله بورنموث، رقیب منچستریونایتد است. (به من ورزش بده)، خارجی",
-      "منچستریونایتد به جاشوا زیرکزی، مهاجم 25 ساله هلندی گفته است که می تواند با باشگاه های دیگر صحبت کند زیرا او به دنبال بازگشت به سری آ است. (Teamtalk), خارجی",
-      "بورنموث با وجود علاقه فزاینده تعدادی از باشگاه های لیگ برتر از جمله استون ویلا، نیوکاسل یونایتد و اورتون، هیچ علاقه ای به اجازه دادن به جیمز هیل، مدافع 24 ساله انگلیس، ندارد تا در ژانویه باشگاه را ترک کند. (Teamtalk)، خارجی"
-    ],
-    "title_en": "Verbruggen on Man Utd radar - Sunday's gossip",
-    "summary_en": "Brightongoalkeeper Bart Verbruggen is a target forManchester United, Juventus are eyeingNottingham Forest's Liam Delap, andArsenalhave made enquiries about Turkey forward Kenan Yildiz and Brazilian yo...",
-    "content_en": [
-      "Brightongoalkeeper Bart Verbruggen is a target forManchester United, Juventus are eyeingNottingham Forest's Liam Delap, andArsenalhave made enquiries about Turkey forward Kenan Yildiz and Brazilian youngster Breno Sales.",
-      "Brighton'sNetherlands goalkeeper Bart Verbruggen, 24, is one of the standout names onManchester United'slist of potential replacements for Belgium stopper Senne Lammens, 24.(Teamtalk),external",
-      "Nottingham Forestforward Liam Delap is high onJuventus'wishlist for the summer with the 23-year-old Englishman seen as a reliable option at number nine.(Gazzetta dello Sport - in Italian),external",
-      "Arsenalhave made enquiries about Turkey forward Kenan Yildiz but the 21-year-old's Â£83m valuation and current clubJuventus'reluctance to sell in January make a summer bid more likely.(Turkish-Football via Goal),external",
-      "Manchester Unitedmanager Mauricio Pochettino will prioritise signings with Premier League experience in the January transfer window.(TNT Sports),external",
-      "Tottenham Hotspurmight choose to rivalManchester Unitedfor the signing ofBournemouth's French left-back Adrien Truffert, 25.(Give Me Sport),external",
-      "Manchester Unitedhave told 25-year-old Netherlands forward Joshua Zirkzee he can talk to other clubs as he seeks a return to Serie A.(Teamtalk),external",
-      "Bournemouthhave no interest in allowing England defender James Hill, 24, to leave the club in January despite mounting interest from a number of Premier League clubs, includingAston Villa,Newcastle UnitedandEverton.(Teamtalk),external"
-    ],
-    "category": "world",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cqkgm3z54dg1o?at_medium=RSS&at_campaign=rss",
-    "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/f6d1/live/4bb05cc0-f64d-11f1-a11e-7d1d67700488.png",
-    "timestamp": "2026-12-13T13:55:07.748773Z",
-    "news_id": 7023
-  },
-  {
-    "title": "هزینه‌های «هرز» پیچ‌های تراکتور را «شُل» کرد؛ یک مانور دیگر از زنوزی!",
-    "summary": "حواشی دیدار تراکتور و فجر سپاسی در شیراز، بار دیگر محمدرضا زنوزی را به اعلام کناره‌گیری از مالکیت سرخپوشان تبریزی رساند؛ تصمیمی تکراری که در سال‌های گذشته نیز چندین بار تکرار شده است!",
-    "content": [
-      "حواشی دیدار تراکتور و فجر سپاسی در شیراز، بار دیگر محمدرضا زنوزی را به اعلام کناره‌گیری از مالکیت سرخپوشان تبریزی رساند؛ تصمیمی تکراری که در سال‌های گذشته نیز چندین بار تکرار شده است!",
-      "به گزارش خبرنگار مهر، دیدارهای معوقه هفته یازدهم لیگ برتر فوتبال کشور در حالی انجام شد که استقلال تهران با پیروزی ۲ بر صفر مقابل شمس آذر قزوین گام مهمی برای کسب عنوان قهرمانی نیم فصل برداشت تا فعلا با کسب ۳۰ امتیاز از ۱۴ بازی سایه به سایه پرسپولیس و سپاهان که هم امتیاز با این تیم با وجود یک بازی بیسشتر در رتبه های اول و دوم هستند حرکت کند.",
-      "این در حالی است که تراکتور در بازی معوقه تن به تساوی بدون گل مقابل فجر سپاسی در شیراز داد تا شاگردان جواد نکونام در ادامه سیر نزولی خود در رقابت های آسیایی این بار در فوتبال باشگاهی ایران نیز رو به پایین حرکت کنند و رتبه پنجم را با ۲۵ امتیاز از ۱۴ بازی کسب کنند. همین تساوی کافی بود تا تراکتور به تندترین شکل ممکن بار دیگر نسبت به فضای مسموم استادیوم ها اعتراض کند و کار به جاهای باریک‌تری هم برای چندمین بار از سوی مالک و مدیرعامل هم بکشد.",
-      "تساوی بدون گل مقابل فجر سپاسی در شیراز و اتفاقات رخ‌داده در حاشیه این مسابقه، به‌ویژه شعارهای توهین‌آمیزی که خشم هواداران تراکتور را به دنبال داشت، شرایطی را رقم زد که محمدرضا زنوزی بار دیگر تصمیم به کناره‌گیری از مالکیت این باشگاه گرفت. او اعلام کرده است که مالکیت تراکتور را به هیات فوتبال استان واگذار می‌کند تا وضعیت آینده باشگاه مشخص شود.",
-      "این البته نخستین بار نیست که زنوزی چنین موضعی می‌گیرد. در دو فصل گذشته و حتی در سال‌های ابتدایی حضورش در تراکتور نیز بارها صحبت از واگذاری مالکیت و کنار رفتن او مطرح شده است؛ تصمیم‌هایی که در نهایت هیچ‌گاه به مرحله اجرا نرسیدند و زنوزی همچنان در جایگاه مالک باشگاه باقی ماند.",
-      "واقعیت این است که تراکتور برای زنوزی صرفاً یک باشگاه فوتبال نبوده است. حضور او در فوتبال تبریز و مالکیت یکی از پرهوادارترین تیم‌های ایران، در کنار جایگاه اقتصادی و تجاری‌اش در این شهر، پیوندی ایجاد کرده که نمی‌توان به سادگی از کنار آن عبور کرد. به همین دلیل، واگذاری مالکیت تراکتور صرفاً با یک اعلام موضع رسانه‌ای به سرانجام نمی‌رسد و نیازمند تعیین تکلیف روشن درباره آینده باشگاه است.",
-      "از سوی دیگر شرایط مالی باشگاه، تعهدات قراردادی اعضای تیم و فشارهای فزاینده هواداری نیز مسائلی نیستند که بتوان آنها را نادیده گرفت. شاید اعلام کناره‌گیری در چنین شرایطی راهی برای کاهش فشارها باشد، اما هواداران تراکتور بیش از هر چیز به دنبال پاسخ روشن درباره آینده تیم محبوب خود هستند.",
-      "در همین فضای ملتهب، سعید مظفری‌زاده از مدیرعاملی تراکتور استعفا کرد و خداداد عزیزی نیز از سمت خود کناره‌گیری کرد تا مجموعه مدیریتی باشگاه با تغییرات و ابهام‌های تازه‌ای روبه‌رو شود. کنار هم قرار گرفتن این تصمیم‌ها، پرسش‌های زیادی درباره برنامه واقعی مالکان و مدیران برای عبور از بحران ایجاد کرده است."
-    ],
-    "title_en": "\"Weed\" costs \"loosen\" tractor screws; Another maneuver from Zenozi!",
-    "summary_en": "The sidelines of the meeting between Tractor and Fajr Sepasi in Shiraz, once again led Mohammad Reza Zenozi to announce his resignation from the ownership of Tabrizi Reds; A repeated decision that has...",
-    "content_en": [
-      "The sidelines of the meeting between Tractor and Fajr Sepasi in Shiraz, once again led Mohammad Reza Zenozi to announce his resignation from the ownership of Tabrizi Reds; A repeated decision that has been repeated several times in the past years!",
-      "According to Mehr reporter, the postponed matches of the 11th week of the country's premier football league were held while Esteghlal Tehran took an important step to win the half-season title with a 2-0 win against Shams Azar Qazvin, and for now, with 30 points from 14 games, they are tied with Persepolis and Sepahan, who are equal in points with this team, despite having one more game in the first and second places.",
-      "At the same time, Tractor lost to a goalless draw against Fajr in Shiraz in the overdue game, so that Javad Nekonam's students continue their downward trend in the Asian competitions, this time in Iran's club football, and take the fifth place with 25 points from 14 games. This draw was enough for Traktor to protest against the poisoned atmosphere of the stadiums in the fastest possible way and for the owner and CEO to work in narrower places for the umpteenth time.",
-      "The goalless draw against Fajar Sepasi in Shiraz and the events that took place on the sidelines of this match, especially the insulting slogans that angered Tractor fans, created the conditions that Mohammad Reza Zenouzi once again decided to step down from the ownership of this club. He has announced that he will hand over the ownership of the tractor to the provincial football board so that the future status of the club can be determined.",
-      "Of course, this is not the first time that Zenozzi takes such a position. In the last two seasons and even in the early years of his presence in Tractor, there have been many talks about handing over ownership and his departure; Decisions that were never implemented in the end and Zenozi remained the owner of the club.",
-      "The fact is that Traktor was not just a football club for Zenozzi. His presence in Tabriz football and the ownership of one of the most popular teams in Iran, along with his economic and commercial status in this city, has created a link that cannot be easily ignored. For this reason, the transfer of ownership of Tractor is not completed with a media announcement and requires a clear determination of the club's future.",
-      "On the other hand, the financial conditions of the club, the contractual obligations of the team members and the growing pressure of the fans are not issues that can be ignored. Maybe announcing his resignation in such a situation is a way to reduce the pressure, but Traktor fans are looking for a clear answer about the future of their beloved team more than anything.",
-      "In this heated atmosphere, Saeed Mozafarizadeh resigned as the CEO of Tractor and Khodadad Azizi also resigned from his position so that the management team of the club will face new changes and uncertainties. The juxtaposition of these decisions raises many questions about"
-    ],
-    "category": "iran",
-    "link": "https://www.mehrnews.com/news/7041350/%D9%87%D8%B2%DB%8C%D9%86%D9%87-%D9%87%D8%A7%DB%8C-%D9%87%D8%B1%D8%B2-%D9%BE%DB%8C%DA%86-%D9%87%D8%A7%DB%8C-%D8%AA%D8%B1%D8%A7%DA%A9%D8%AA%D9%88%D8%B1-%D8%B1%D8%A7-%D8%B4%D9%84-%DA%A9%D8%B1%D8%AF-%DB%8C%DA%A9-%D9%85%D8%A7%D9%86%D9%88%D8%B1-%D8%AF%DB%8C%DA%AF%D8%B1-%D8%A7%D8%B2",
-    "image": "https://media.mehrnews.com/d/2026/12/12/4/6298595.jpg?ts=1797097793148",
-    "timestamp": "2026-12-13T13:55:12.633365Z",
-    "news_id": 7022
-  },
-  {
-    "title": "چرخش به سبک قلعه‌نویی؛ تیم ملی فوتبال به مصاف عمان می‌رود",
-    "summary": "سرمربی تیم ملی فوتبال ایران پس از جلسه با رئیس فدراسیون فوتبال با پیشنهاد عمان برای برگزاری دو دیدار دوستانه موافقت کرد تا شاگردانش در فیفادی پیش‌رو راهی مسقط شوند.",
-    "content": [
-      "سرمربی تیم ملی فوتبال ایران پس از جلسه با رئیس فدراسیون فوتبال با پیشنهاد عمان برای برگزاری دو دیدار دوستانه موافقت کرد تا شاگردانش در فیفادی پیش‌رو راهی مسقط شوند.",
-      "به گزارش خبرنگار مهر، برنامه‌ریزی برای برگزاری دیدارهای دوستانه تیم ملی فوتبال ایران در فیفادی پیش‌رو طی روزهای گذشته با چالش‌هایی همراه شده بود و فدراسیون فوتبال بنابر گفته مهدی خراطی رئیس دپارتمان تیم های ملی برای انتخاب حریفان تدارکاتی با محدودیت‌هایی نظیر تحریم های مالی و همچنین تقویم مسابقات بین المللی دار قاره آفریقا و اروپا روبرو بود.",
-      "در شرایطی که کادر فنی تیم ملی به دنبال فراهم کردن فرصت مناسب برای محک زدن ملی‌پوشان مقابل حریفان خارجی بود، تقویم فشرده مسابقات و برنامه‌های تیم‌های آفریقایی و اروپایی، امکان هماهنگی با برخی گزینه‌های مدنظر را دشوار کرد. از سوی دیگر، مشکلات مربوط به انتقال پول و پرداخت هزینه‌های مورد نیاز برای برگزاری مسابقات نیز از جمله موانعی بود که روند نهایی شدن بازی‌های دوستانه را تحت تأثیر قرار داد.",
-      "در چنین شرایطی، پیشنهاد فدراسیون فوتبال عمان برای برگزاری دو مسابقه دوستانه با تیم ملی ایران بار دیگر در دستور کار قرار گرفت. امیر قلعه‌نویی که پیش از این گزینه‌های دیگری را برای برنامه تدارکاتی تیم ملی دنبال می‌کرد، پس از برگزاری جلسه با مهدی تاج، رئیس فدراسیون فوتبال، با این پیشنهاد موافقت کرد.",
-      "بر اساس تصمیم اتخاذشده، تیم ملی فوتبال ایران در فیفادی پیش‌رو برای برگزاری دو دیدار دوستانه مقابل عمان راهی مسقط خواهد شد تا اردوی آماده‌سازی خود را در این کشور دنبال کند.",
-      "به این ترتیب پس از چند روز گمانه‌زنی درباره انتخاب حریفان تدارکاتی و تغییر گزینه‌های احتمالی، سرانجام عمان به عنوان مقصد تیم ملی مشخص شد تا قلعه‌نویی و همکارانش بتوانند برنامه آماده‌سازی ملی‌پوشان را با تمرکز بیشتری دنبال کنند."
-    ],
-    "title_en": "turning in the castle style; The national football team will face Oman",
-    "summary_en": "After the meeting with the head of the football federation, the head coach of the Iranian national football team agreed to Oman's proposal to hold two friendly matches so that his students could go to...",
-    "content_en": [
-      "After the meeting with the head of the football federation, the head coach of the Iranian national football team agreed to Oman's proposal to hold two friendly matches so that his students could go to Muscat in the upcoming Fifadi.",
-      "According to Mehr reporter, the planning for the friendly matches of the Iranian national football team in the upcoming Fifadi had been accompanied by challenges in the past days, and according to the head of the national teams department, Mehdi Kharati, the football federation was facing restrictions such as financial sanctions and the calendar of international competitions on the continent of Africa and Europe.",
-      "In a situation where the technical staff of the national team sought to provide the right opportunity to test the national team against foreign opponents, the tight calendar of competitions and programs of African and European teams made it difficult to coordinate with some considered options. On the other hand, the problems related to the transfer of money and the payment of expenses needed to hold the matches were also among the obstacles that affected the finalization of the friendly games.",
-      "In this situation, the proposal of the Oman Football Federation to hold two friendly matches with the Iranian national team was once again on the agenda. Amir Qalanoui, who previously followed other options for the preparation program of the national team, agreed to this proposal after holding a meeting with Mehdi Taj, the head of the Football Federation.",
-      "Based on the decision made, Iran's national football team will go to Muscat to hold two friendly matches against Oman in the upcoming Fifadi to continue its training camp in this country.",
-      "In this way, after a few days of speculation about the selection of preparatory opponents and changing possible options, Oman was finally determined as the destination of the national team, so that Ghalenooi and his colleagues could follow the preparation program of the national team with more focus."
-    ],
-    "category": "transfer",
-    "link": "https://www.mehrnews.com/news/7041374/%DA%86%D8%B1%D8%AE%D8%B4-%D8%A8%D9%87-%D8%B3%D8%A8%DA%A9-%D9%82%D9%84%D8%B9%D9%87-%D9%86%D9%88%DB%8C%DB%8C-%D8%AA%DB%8C%D9%85-%D9%85%D9%84%DB%8C-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84-%D8%A8%D9%87-%D9%85%D8%B5%D8%A7%D9%81-%D8%B9%D9%85%D8%A7%D9%86-%D9%85%DB%8C-%D8%B1%D9%88%D8%AF",
-    "image": "https://media.mehrnews.com/d/2026/11/18/4/6267886.jpg?ts=1794999688216",
-    "timestamp": "2026-12-13T13:55:16.039769Z",
-    "news_id": 7021
-  },
-  {
-    "title": "اعلام زمان برنامه مسابقات هفته های هجدهم تا بیست و سوم لیگ برتر",
-    "summary": "سازمان لیگ برتر فوتبال زمان مسابقات هفته های هجدهم تا بیست و سوم را اعلام کرد.",
-    "content": [
-      "سازمان لیگ برتر فوتبال زمان مسابقات هفته های هجدهم تا بیست و سوم را اعلام کرد.",
-      "به گزارش خبرگزاری مهر و به نقل از سایت سازمان لیگ، برنامه مسابقات به شرح زیر است:",
-      "* فجر سپاسی شیراز - خیبر خرم آباد- ساعت ۱۵- ورزشگاه پارس شیراز* ملوان بندر انزلی - صنعت نفت آبادان- ساعت ۱۵- ورزشگاه سیروس قایقران انزلی* فولاد خوزستان - ذوب آهن اصفهان- ساعت ۱۷- ورزشگاه شهدای فولاد اهواز",
-      "* پیکان تهران - تراکتورتبریز- ساعت ۱۵- ورزشگاه پاس تهران* آلومینیوم اراک- استقلال خوزستان- ساعت ۱۵- ورزشگاه امام خمینی(ره) اراک* نساجی مازندران - گل گهر سیرجان- ساعت ۱۵- ورزشگاه وطنی قائمشهر* پرسپولیس - شمس آذر قزوین- ساعت ۱۶:۳۰- ورزشگاه شهداء شهر قدس* فولاد مبارکه سپاهان- چادرملو اردکان- ساعت ۱۷:۱۵- ورزشگاه نقش جهان اصفهان",
-      "* مس شهربابک - استقلال- ساعت ۱۶:۳۰- ورزشگاه شهید سلیمانی شهر بابک",
-      "* ذوب آهن اصفهان – ملوان بندر انزلی- ساعت ۱۵- ورزشگاه شهر فولادشهر اصفهان* صنعت نفت آبادان - فجر سپاسی شیراز- ساعت ۱۵:۳۰- ورزشگاه تختی آبادان",
-      "* تراکتورتبریز -فولاد مبارکه سپاهان- ساعت ۱۵- ورزشگاه یادگارامام تبریز* شمس آذر قزوین - فولاد خوزستان- ساعت ۱۵- ورزشگاه سردار آزادگان قزوین* گل گهر سیرجان- پیکان تهران- ساعت ۱۵- ورزشگاه شهید سلیمانی سیرجان* چادرملو اردکان- آلومینیوم اراک- ساعت ۱۵- ورزشگاه شهید نصیری یزد* استقلال خوزستان- پرسپولیس- ساعت ۱۷- ورزشگاه غدیراهواز",
-      "* خیبر خرم آباد - مس شهربابک- ساعت ۱۵- ورزشگاه تختی خرم آباد* استقلال- نساجی مازندران- ساعت ۱۶:۴۵- ورزشگاه شهداء شهر قدس"
-    ],
-    "title_en": "Announcement of the schedule of matches for the 18th to 23rd weeks of the Premier League",
-    "summary_en": "The organization of the Premier Football League announced the time of the matches from the 18th to the 23rd weeks.",
-    "content_en": [
-      "The organization of the Premier Football League announced the time of the matches from the 18th to the 23rd weeks.",
-      "According to Mehr news agency and quoted from the website of the league organization, the tournament schedule is as follows:",
-      "* Fajr Sepasi Shiraz - Khyber Khorramabad- 15:00- Pars Shiraz Stadium* Anzali Bandar Sailor - Abadan Oil Industry- 15:00- 15:00- Siros Boatman Anzali Stadium* Khuzestan Steel - Isfahan Steel Smelter- 17:00- Ahvaz Shahadai Steel Stadium",
-      "* Pikan Tehran - Tractor Tabriz - 15:00 - Pass Tehran Stadium * Arak Aluminum - Esteghlal Khuzestan - 15:00 - Imam Khomeini (RA) Arak Stadium * Mazandaran Textile - Gol Gohar Sirjan - 15:00 - Vatani Qaimshahr Stadium * Persepolis - Shams Azar Qazvin - 16:30 - Shahada Shahr Qods Stadium * Folad Mobarake Sepahan - Chadormello Ardakan - 17:15 - Naqsh Jahan Stadium Isfahan",
-      "* Mes Shahrbabak - Esteghlal - 16:30 - Shahid Soleimani Stadium, Shahrbabak",
-      "* Zob Ahan Isfahan - Molan Bandar Anzali - 15:00 - Foladshahr Shahr Stadium, Isfahan * Sanat Naft Abadan - Fajr Sepasi, Shiraz - 15:30 - Takhti Stadium, Abadan",
-      "* Tractor Tabriz - Mobarake Sepahan Steel - 15:00 - Yadgar Imam Stadium, Tabriz * Shams Azar Qazvin - Khuzestan Steel - 15:00 - Sardar Azadegan Stadium, Qazvin * Gol Gohar Sirjan - Tehran Pikan - 15:00 - Shahid Soleimani Stadium Sirjan - 15:00 - Chadormelo Ardakan - Arak Aluminum - 15:00 - Shahid Nasiri Stadium, Yazd * Esteghlal Khuzestan - Persepolis - 17:00 - Ghadirahvaz Stadium",
-      "* Khyber Khorramabad - Mes Shahrbabak - at 15:00 - Takhti Stadium in Khorramabad * Esteghlal - Nasaji Mazandaran - at 16:45 - Shahada Shahr Quds Stadium"
-    ],
-    "category": "iran",
-    "link": "https://www.mehrnews.com/news/7041317/%D8%A7%D8%B9%D9%84%D8%A7%D9%85-%D8%B2%D9%85%D8%A7%D9%86-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D9%87-%D9%85%D8%B3%D8%A7%D8%A8%D9%82%D8%A7%D8%AA-%D9%87%D9%81%D8%AA%D9%87-%D9%87%D8%A7%DB%8C-%D9%87%D8%AC%D8%AF%D9%87%D9%85-%D8%AA%D8%A7-%D8%A8%DB%8C%D8%B3%D8%AA-%D9%88-%D8%B3%D9%88%D9%85-%D9%84%DB%8C%DA%AF-%D8%A8%D8%B1%D8%AA%D8%B1",
-    "image": "https://media.mehrnews.com/d/2026/12/12/4/6298596.jpg?ts=1797097799884",
-    "timestamp": "2026-12-13T13:55:19.592494Z",
-    "news_id": 7020
-  },
-  {
-    "title": "مشکلات گلزنی لیورپول برای ایراولا گران تمام می شود",
-    "summary": "برترین ها: لیدز لیورپول را در آنفیلد ناامید کرد تا پس از تساوی بدون گل امتیاز کسب کند",
-    "content": [
-      "برترین ها: لیدز لیورپول را در آنفیلد ناامید کرد تا پس از تساوی بدون گل امتیاز کسب کند",
-      "برای پنجمین بار در این فصل، لیورپول در یک بازی لیگ برتر موفق به گلزنی نشد و چهار تا از آن ها اکنون در آنفیلد حضور دارند.",
-      "تنها یک بار در آنفیلد در فصل 2024-25 و دو بار در 25-26 زیر نظر آرن اسلات شکست خورده است، این اتفاق زیر نظر آندونی ایراولا به یک اتفاق عادی تبدیل می شود و آخرین آن تساوی 0-0 شنبه در خانه لیدز یونایتد است.",
-      "این بازیکن اسپانیایی گفت که این بازی نبود که باید 0-0 به پایان می رسید و تعداد گل های مورد انتظار نهایی (xG) 2.35 برای لیورپول نشان می دهد که آنها به اندازه کافی برای پیروزی تلاش کردند.",
-      "او گفت: «فکر می‌کنم موقعیت‌های بسیار واضحی برای گلزنی داشتیم، اما این کار را انجام ندادیم.",
-      "لیورپول اکنون تنها سه بازی از هشت بازی خود در لیگ برتر را در آنفیلد در این فصل برده است (3 شکست 2) که کمترین تعداد آنها در این مرحله از مسابقات است.",
-      "کریس ساتون، مهاجم سابق چلسی و بلکبرن روورز به بی‌بی‌سی گفت: «این باور نکردنی است که چقدر فرصت‌های روشنی داشته‌اند.",
-      "لیورپول موقعیت‌های بزرگی را در نیمه دوم از دست داد. آنها موقعیت‌های واضحی داشتند و از آنها استفاده نکردند. می‌توانست به هر ترتیبی پیش برود، لیورپول هنوز کارهایی برای انجام دادن دارد. آیا آنها برای قهرمانی به چالش خواهند کشید؟"
-    ],
-    "title_en": "Liverpool's goalscoring problems prove costly for Iraola",
-    "summary_en": "Highlights: Leeds frustrate Liverpool at Anfield to earn point after goalless draw",
-    "content_en": [
-      "Highlights: Leeds frustrate Liverpool at Anfield to earn point after goalless draw",
-      "For the fifth time this season,Liverpoolfailed to score in a Premier League game, with four of those blanks now coming at Anfield.",
-      "Having only failed to score once at Anfield in 2024-25 and twice in 25-26 under Arne Slot, it is becoming a more regular occurrence under Andoni Iraola with the latest being Saturday's0-0 draw at home to Leeds United.",
-      "The Spaniard said that it was not a game that should have ended 0-0 and the final expected goals (xG) tally of 2.35 forLiverpoolsuggests that they did enough to win.",
-      "\"I think we've had very clear chances to score goals but we haven't done it,\" he said.",
-      "Liverpoolhave now won just three of their eight Premier League games at Anfield this season (D3 L2), which is their joint-fewest at this stage of the competition.",
-      "\"It's incredible how many clear-cut opportunities they've had,\" formerChelseaand Blackburn Rovers striker Chris Sutton told BBC Final Score.",
-      "\"Liverpoolmissed big chances in the second half. They had clear-cut chances and didn't take them. It could have gone either way,Liverpoolhave work to do still. Are they going to challenge for the title? Not with that performance.\""
-    ],
-    "category": "world",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cx5y102nv08ro?at_medium=RSS&at_campaign=rss",
-    "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/a6ea/live/5df31740-f668-11f1-87da-8f7c42777607.jpg",
-    "timestamp": "2026-12-13T12:27:39.292535Z",
-    "news_id": 7019
-  },
-  {
-    "title": "\"تأسف بار\" و \"تحقیرآمیز\" - فشار روی اونیل پس از باخت افزایش می یابد",
-    "summary": "برترین ها: نیوکاسل در ده دقیقه اول 3 گل زد تا ایپسویچ را در پورتمن رود شکست دهد",
-    "content": [
-      "برترین ها: نیوکاسل در ده دقیقه اول 3 گل زد تا ایپسویچ را در پورتمن رود شکست دهد",
-      "هرگز به عنوان یک مدیر شنیدن این کلمات برای شما خوب نیست، به خصوص زمانی که از طرف طرفداران خودتان باشد.",
-      "این مورد برای گری اونیل، سرمربی ایپسویچ در پایان باخت 3-0 تیمش در خانه نیوکاسل بود، که باعث شد تراکتور بویز برای اولین بار در این فصل به منطقه سقوط سقوط کند.",
-      "ایپسویچ هر سه گل را در 10 دقیقه ابتدایی وحشتناک دریافت کرد، عملکردی که باعث شد کریس ساتون، مهاجم سابق لیگ برتر انگلیس آن را \"تأسف بار و تحقیرآمیز\" خواند.",
-      "در حالی که اونیل در خیابان پورتمن قدم می زد تا هواداران را پس از پایان تمام وقت تشویق کند، برخی از هواداران او را هو کردند و او را با شعارهایی طعنه زدند زیرا ناامیدی آنها از وضعیت مخمصه باشگاه افزایش یافت.",
-      "این شکست نهمین شکست ایپسویچ در این فصل در لیگ برتر بود، در حالی که آنها از 10 اکتبر تاکنون هیچ بازی را نبرده اند.",
-      "اونیل در پاسخ به سوال بی بی سی اسپورت بعد از theNewcastleloss که آیا نگران موقعیت خود است یا خیر، گفت: \"من یک لحظه به آن فکر نکرده ام.\"",
-      "او در مورد تشویق های ایپسویچ فن ها به او افزود: \"من با طرفداران خود مشکلی ندارم، ما همه انتقادهایی را که پس از اجرای چنین نمایشی به سمت ما می زنند، می پذیریم.\""
-    ],
-    "title_en": "'Pathetic' and 'humiliating' - pressure increases on O'Neil after loss",
-    "summary_en": "Highlights: Newcastle score three in first ten minutes to thrash Ipswich at Portman Road",
-    "content_en": [
-      "Highlights: Newcastle score three in first ten minutes to thrash Ipswich at Portman Road",
-      "It is never nice as a manager to hear those words chanted at you, especially when it comes from your own fans.",
-      "That was the case forIpswichboss Gary O'Neil at the end ofhis side's 3-0 lossat home toNewcastle, which saw the Tractor Boys drop into the relegation zone for the first time this season.",
-      "Ipswichconceded all three goals in a dreadful first 10 minutes, with the performance leading former Premier League striker Chris Sutton to call it \"pathetic and humiliating\".",
-      "As O'Neil walked around Portman Road to applaud the fans after full-time, some of the supporters booed and taunted him with chants as their frustrations at the club's predicament grew.",
-      "This defeat wasIpswich's ninth in the Premier League this season, while they have not won a game since 10 October.",
-      "Asked by BBC Sport after theNewcastleloss if he was concerned about his position, O'Neil said: \"I haven't given it a moment's thought.\"",
-      "On the boos aimed at him byIpswichfans, he added: \"I have no problem with our fanbase, we accept all criticism they throw our way after a performance like that.\""
-    ],
-    "category": "world",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cx7v2g0p706zo?at_medium=RSS&at_campaign=rss",
-    "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/2aa1/live/4bb514b0-f66e-11f1-a177-cdd300155b36.jpg",
-    "timestamp": "2026-12-13T12:27:40.260912Z",
-    "news_id": 7018
-  },
-  {
-    "title": "لوئیس پاتر در مقابل توخل چشم را به خود جلب می کند",
-    "summary": "برترین ها: برنتفورد در دربی لندن مقابل فولام به برتری رسید",
-    "content": [
-      "برترین ها: برنتفورد در دربی لندن مقابل فولام به برتری رسید",
-      "پدر کین لوئیس پاتر به سرعت متوجه شد که او در کودکی با پسر گلزن خود قرارداد نسبتاً گران قیمتی بسته است.",
-      "به عنوان یک مهاجم نوپا که در هال بزرگ می‌شد، به لوئیس پاتر برای هر گل با پای راست 1 پوند، برای هر ضربه پای چپ 2 پوند و برای گلزنی با ضربه سر 5 پوند وعده داده شد.",
-      "پس از غارت 9 گل در اولین بازی خود، پدرش کارل عاقلانه به این طرح پایان داد.",
-      "با وجود عقب نشینی انگیزه های مالی، لوئیس-پاتر بازدارنده نبود. تا سن 11 سالگی او 300 گل برای باشگاه نوجوانان خود به ثمر رساند که از جمله 128 گل در یک فصل بود.",
-      "غریزه گلزنی او تیز باقی مانده است، حتی اگر موقعیت او در زمین تا حدودی در سال های بعد تغییر کرده باشد.",
-      "مدافع برنتفوردلفت پنجمین گل فصل خود در لیگ برتر را در حالی به ثمر رساند که زنبورها با پیروزی 2-0 مقابل حریف فولامون در غرب لندن، شنبه به جمع چهار تیم برتر بازگشتند.",
-      "این یک نمایش شوخی از سوی این مدافع 25 ساله با شور و شوق نام کوچکش بود."
-    ],
-    "title_en": "Lewis-Potter catches the eye in front of Tuchel",
-    "summary_en": "Highlights: Brentford come out on top in London derby against Fulham",
-    "content_en": [
-      "Highlights: Brentford come out on top in London derby against Fulham",
-      "Keane Lewis-Potter's father quickly realised he had struck a rather expensive deal with his goalscoring son when he was a child.",
-      "As a budding striker, growing up inHull, Lewis-Potter was promised Â£1 for every right-footed goal, Â£2 for every left-footed strike and Â£5 for scoring with a header.",
-      "After plundering nine goals in his first match, his dad Karl wisely ended the scheme.",
-      "Despite the withdrawal of the financial incentive Lewis-Potter was undeterred. By the age of 11 he had scored 300 goals for his junior club, including 128 in a single season.",
-      "His goalscoring instincts have stayed sharp, even if his position on the pitch has changed somewhat in the years since.",
-      "TheBrentfordleft-back scored his fifth Premier League goal of the season as the Bees swaggered back into the top fourwith a 2-0 victory at west London rivals Fulhamon Saturday.",
-      "It was a buccaneering display by the 25-year-old defender, with the enthusiasm of his first name."
-    ],
-    "category": "world",
-    "link": "https://www.bbc.co.uk/sport/football/articles/c3qj5x9r1w2yo?at_medium=RSS&at_campaign=rss",
-    "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/f0a3/live/b1dbc860-f655-11f1-9ab6-f7189ec9eaff.jpg",
-    "timestamp": "2026-12-13T12:27:42.078798Z",
-    "news_id": 7017
-  },
-  {
-    "title": "ایپسویچ به منطقه سقوط سقوط کرد زیرا نیوکاسل به پیروزی رسید",
-    "summary": "ماتیاس فرناندز-پاردو اولین گل‌های لیگ برتر خود را برای نیوکاسل به ثمر رساند که تیم میهمان با نتیجه 3-0 در پورتمن رود از ایپسویچ تاون گذشت - شکستی که باعث سقوط ایپسویچ به منطقه سقوط لیگ برتر شد.",
-    "content": [
-      "ماتیاس فرناندز-پاردو اولین گل‌های لیگ برتر خود را برای نیوکاسل به ثمر رساند که تیم میهمان با نتیجه 3-0 در پورتمن رود از ایپسویچ تاون گذشت - شکستی که باعث سقوط ایپسویچ به منطقه سقوط لیگ برتر شد.",
-      "گزارش بازی: لیگ برتر - ایپسویچ تاون 0-3 نیوکاسل یونایتد"
-    ],
-    "title_en": "Ipswich drop into relegation zone as Newcastle cruise to victory",
-    "summary_en": "Matias Fernandez-Pardo scores his first Premier League goals for Newcastle as the away side cruise past Ipswich Town 3-0 at Portman Road - a defeat which sees Ipswich drop into the Premier League rele...",
-    "content_en": [
-      "Matias Fernandez-Pardo scores his first Premier League goals for Newcastle as the away side cruise past Ipswich Town 3-0 at Portman Road - a defeat which sees Ipswich drop into the Premier League relegation zone.",
-      "MATCH REPORT:Premier League - Ipswich Town 0-3 Newcastle United"
-    ],
-    "category": "world",
-    "link": "https://www.bbc.co.uk/sport/football/videos/cvx2x6drwgd4o?at_medium=RSS&at_campaign=rss",
-    "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/492e/live/d64fe170-f64d-11f1-a11e-7d1d67700488.jpg",
-    "timestamp": "2026-12-13T12:27:43.691412Z",
-    "news_id": 7016
-  },
-  {
-    "title": "لیورپول در تساوی بدون گل در آنفیلد از لیدز ناامید شد",
-    "summary": "فرم بی تفاوت لیورپول در حالی ادامه دارد که آنها در آنفیلد در لیگ برتر با تساوی بدون گل مقابل لیدز یونایتد در آنفیلد متوقف شده اند.",
-    "content": [
-      "فرم بی تفاوت لیورپول در حالی ادامه دارد که آنها در آنفیلد در لیگ برتر با تساوی بدون گل مقابل لیدز یونایتد در آنفیلد متوقف شده اند.",
-      "گزارش بازی: لیگ برتر - لیورپول 0-0 لیدز یونایتد"
-    ],
-    "title_en": "Liverpool frustrated by Leeds in goalless draw at Anfield",
-    "summary_en": "Liverpool's indifferent form continues as they're held to a goalless draw by Leeds United at Anfield in the Premier League.",
-    "content_en": [
-      "Liverpool's indifferent form continues as they're held to a goalless draw by Leeds United at Anfield in the Premier League.",
-      "MATCH REPORT:Premier League - Liverpool 0-0 Leeds United"
-    ],
-    "category": "world",
-    "link": "https://www.bbc.co.uk/sport/football/videos/c9gkl02n066zo?at_medium=RSS&at_campaign=rss",
-    "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/dd48/live/7b0abfa0-f64e-11f1-a11e-7d1d67700488.jpg",
-    "timestamp": "2026-12-13T12:27:44.539238Z",
-    "news_id": 7015
-  },
-  {
-    "title": "تاتنهام با بردی کم در برابر چارلتون امیدهای اروپایی ها را تقویت کرد",
-    "summary": "تاتنهام با پیروزی خانگی در مقابل چارلتون، تیم انتهایی لیگ زنان در لیگ قهرمانان اروپا، در امتیازات با شیرهای لندن سیتی در رتبه های مقدماتی لیگ قهرمانان اروپا قرار گرفت.",
-    "content": [
-      "تاتنهام با پیروزی خانگی در مقابل چارلتون، تیم انتهایی لیگ زنان در لیگ قهرمانان اروپا، در امتیازات با شیرهای لندن سیتی در رتبه های مقدماتی لیگ قهرمانان اروپا قرار گرفت."
-    ],
-    "title_en": "Tottenham boost European hopes with narrow win over Charlton",
-    "summary_en": "Tottenham move level on points with London City Lionesses in the Champions League qualification spots with a narrow home win over Women's Super League bottom side Charlton.",
-    "content_en": [
-      "Tottenham move level on points with London City Lionesses in the Champions League qualification spots with a narrow home win over Women's Super League bottom side Charlton."
-    ],
-    "category": "ucl",
-    "link": "https://www.bbc.co.uk/sport/football/videos/cmwy8j40x5ljo?at_medium=RSS&at_campaign=rss",
-    "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/2aca/live/b9af75e0-f5ac-11f1-a177-cdd300155b36.jpg",
-    "timestamp": "2026-12-13T12:27:45.130755Z",
-    "news_id": 7014
   }
 ]
